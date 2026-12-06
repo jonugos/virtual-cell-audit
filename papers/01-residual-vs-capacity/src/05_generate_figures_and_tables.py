@@ -389,7 +389,7 @@ def make_fig2(df_sum: pd.DataFrame) -> None:
     for sp_k in ("top", "right", "bottom", "left"):
         ax_a.spines[sp_k].set_visible(False)
     ax_a.tick_params(axis="y", length=0, pad=2)
-    ax_a.set_title(r"Per-Split Held-Out Pearson $\Delta$ Across 13 Leak-Free Settings", pad=12, loc="left")
+    ax_a.set_title(r"Per-Split Held-Out Pearson $\Delta$ Across 13 Control-Disjoint Settings", pad=12, loc="left")
     panel_tag(ax_a, "a", x=-0.19, y=1.06)
 
     # Panel b: Condition-Paired Formulation Lift Forest Plot (Residual α=50 - Direct α=1)

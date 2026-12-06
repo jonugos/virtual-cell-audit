@@ -704,7 +704,7 @@ def build_fig4() -> None:
 
 
 # =============================================================================
-# Figure 5: Non-Tautological PolyChrom-Gate & Headless Edge PDFium Architecture
+# Figure 5: Out-of-Sample PolyChrom-Gate & Headless Edge PDFium Architecture
 # =============================================================================
 def render_fig5d_pdfium(out_pdf: Path) -> None:
     """Render DeepMind-UI HTML/CSS + inline SVG + DM Sans vector schematic via Edge PDFium."""
@@ -1005,7 +1005,7 @@ def build_fig5() -> None:
     ax.grid(axis="y", linestyle=":", linewidth=0.5, alpha=0.5)
     ax.legend(frameon=False, loc="upper left", fontsize=5.9)
 
-    # Panel 5c: Non-tautological closed-chromatin false-positive reduction (no box overlap!)
+    # Panel 5c: Out-of-sample closed-chromatin false-positive reduction (no box overlap!)
     ax = fig.add_subplot(gs[0, 2])
     panel_title(ax, "c", "Closed-Chromatin FPs", x=-0.20)
     regs_c = ["Calibrated F1\nThreshold", "Matched Top-K\nCalls (K=22,229)"]

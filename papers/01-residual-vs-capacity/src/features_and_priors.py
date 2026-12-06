@@ -1,4 +1,4 @@
-"""Leak-free biological & chemical perturbation features, graph priors, and empirical Δ̄ anchors."""
+"""Control-disjoint biological & chemical perturbation features, graph priors, and empirical Δ̄ anchors."""
 
 from __future__ import annotations
 
@@ -333,7 +333,7 @@ def build_coexpression_graph_train_only(
 def build_gene_network_embeddings(
     string_adj: sp.csr_matrix, go_adj: sp.csr_matrix, dim: int = 256, seed: int = 20261202
 ) -> np.ndarray:
-    """Compute leak-free spectral/SVD embeddings of STRING v12 + GO biological graphs (for GATv2-lite)."""
+    """Compute out-of-fold spectral/SVD embeddings of STRING v12 + GO biological graphs (for GATv2-lite)."""
     combined = sp.hstack([string_adj, go_adj], format="csr")
     k = min(dim, combined.shape[0] - 2)
     svd = TruncatedSVD(n_components=k, random_state=seed)

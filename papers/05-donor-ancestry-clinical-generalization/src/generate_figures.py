@@ -197,7 +197,7 @@ def make_fig1() -> None:
         "Patient Age in GEO",
         "Multi-Patient (N >= 5)",
         "Clean Paired N >= 5 (Train)",
-        "Leak-Free Paired N >= 5 (Test)",
+        "Unconfounded Paired N >= 5 (Test)",
     ]
     audit_pcts = [5.0, 5.0, 5.0, 50.0, 27.3, 0.0]
     audit_lbls = ["1/20 (5%)", "1/20 (5%)", "1/20 (5%)", "10/20 (50%)", "3/11 (27%)", "0/9 (0%)"]
@@ -848,7 +848,7 @@ def make_fig5_playwright() -> None:
       </div>
       <div class="arrow-col"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h10M8 3l4 4-4 4" stroke="#475569" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="stage-card s2">
-        <div class="st-sub" style="color:#B45309">Stage 2 &middot; Zero-Leakage Prior</div>
+        <div class="st-sub" style="color:#B45309">Stage 2 &middot; Baseline-Only Prior</div>
         <div class="st-head">Donor Baseline Tone Conditioning (K=0)</div>
         <ul class="st-list">
           <li>Extract 12-gene sentinel ISG tone <i>T<sub>d</sub></i> from unperturbed <i>x</i><sub>ctrl</sub></li>

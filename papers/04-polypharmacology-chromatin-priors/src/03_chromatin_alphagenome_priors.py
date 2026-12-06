@@ -1347,7 +1347,7 @@ def evaluate_chromatin_gated_predictor_on_tahoe(
     te_sub_mask = arr_top1k[te_mask] == 0
     y_sub = y_te[te_sub_mask]
 
-    # Non-tautological closed-chromatin false positive metrics:
+    # Out-of-sample closed-chromatin false positive metrics:
     # (1) At matched total predicted positives (K = sum(y_te) top-ranked test calls)
     n_pos_te = int(np.sum(y_te))
     top_m_idx_m = np.argsort(prob_mrna)[::-1][:n_pos_te]

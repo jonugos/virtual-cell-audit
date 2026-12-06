@@ -473,7 +473,7 @@ def main() -> None:
         print(f"[GPU Released] Post-cleanup free VRAM: {torch.cuda.mem_get_info(0)[0]/1e9:.2f} GB", flush=True)
 
     # Reconstruct M=5 ensemble expression for all 198 tasks
-    print("Reconstructing M=5 ensemble continuous expression and running leak-free donor/patient evaluation...", flush=True)
+    print("Reconstructing M=5 ensemble continuous expression and running out-of-fold donor/patient evaluation...", flush=True)
     y_cg_all = []
     d_cg_all = []
     cg_res_all = []
