@@ -4,7 +4,7 @@
 
 Reproducible research codebase, canonical verification tables, publication figures, and preprint manuscript for *Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models* (auditing `google/cellgemma-e4b` across statistical formulation, knowledge-graph and cis-regulatory priors, demographic/clinical cohort confounding, `EquiCalib`, and translational target-safety gating; Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`, `v1.0.0` DOI `https://doi.org/10.5281/zenodo.24902488`).
 
-> **Companion Repository (`FlashCellGemma`):** For the standalone inference systems, single-pass logit readout, covariate-conditioned `UnifiedAssayDecoder`, and `Mondrian-CRC` conformal calibration software & manuscript, see [`jonugos/flash-cellgemma`](https://github.com/jonugos/flash-cellgemma) (`https://doi.org/10.5281/zenodo.24902490`).
+> **Companion & Related Repositories:** For the standalone inference systems, single-pass logit readout, covariate-conditioned `UnifiedAssayDecoder`, and `Mondrian-CRC` conformal calibration software & manuscript, see [`jonugos/flash-cellgemma`](https://github.com/jonugos/flash-cellgemma) (Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902490`; `v1.0.0` `https://doi.org/10.5281/zenodo.24902491`). For the related multi-format CRISPR screen-ontology and donor-overlap benchmark, see [`jonugos/crispr-screen-hygiene-case-study`](https://github.com/jonugos/crispr-screen-hygiene-case-study). Author ORCID: `https://orcid.org/0000-0002-8306-4952`.
 
 ## Repository Structure & Preprint Manuscript
 

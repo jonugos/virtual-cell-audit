@@ -3,14 +3,14 @@
 <div class="author-header">
 <div class="author-name">João Rocha-Gomes, MD, MSc<sup>1,*</sup></div>
 <div class="affil-line"><sup>1</sup> RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal</div>
-<div class="corresp-line"><sup>*</sup> Correspondence: <a href="mailto:jngomes@med.up.pt">jngomes@med.up.pt</a></div>
+<div class="corresp-line"><sup>*</sup> Correspondence: <a href="mailto:jngomes@med.up.pt">jngomes@med.up.pt</a> · ORCID: <a href="https://orcid.org/0000-0002-8306-4952">0000-0002-8306-4952</a></div>
 </div>
 
 ---
 
 ## Supplementary Table S1 | Complete Registry of Canonical Flagship Claims (flagship_master_claims.csv)
 
-Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*; companion inference preprint `FlashCellGemma` at `https://github.com/jonugos/flash-cellgemma`) traces verbatim to a machine-readable output generated inside Tracks 01 (P1), 03 (P3), 04 (P4), and 05 (P5):
+Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*, `https://github.com/jonugos/virtual-cell-audit`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`; companion inference preprint `FlashCellGemma` at `https://github.com/jonugos/flash-cellgemma`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902490`; v1.0.0 `https://doi.org/10.5281/zenodo.24902491`; related CRISPR screen-ontology benchmark at `https://github.com/jonugos/crispr-screen-hygiene-case-study`) traces verbatim to a machine-readable output generated inside Tracks 01 (P1), 03 (P3), 04 (P4), and 05 (P5):
 
 | Source Track | Metric Key | Verified Value | Unit | Underlying Result File |
 | :--- | :--- | ---: | :--- | :--- |
