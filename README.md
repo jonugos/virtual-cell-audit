@@ -1,8 +1,10 @@
 # Virtual-Cell Forensic Audit (`CellGemma`)
 
-Reproducible research codebase, canonical verification tables, publication figures, and preprint manuscript for *Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models* (auditing `google/cellgemma-e4b` across statistical formulation, knowledge-graph and cis-regulatory priors, demographic/clinical cohort confounding, `EquiCalib`, and translational target-safety gating).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24902487.svg)](https://doi.org/10.5281/zenodo.24902487)
 
-> **Companion Repository (`FlashCellGemma`):** For the standalone inference systems, single-pass logit readout, covariate-conditioned `UnifiedAssayDecoder`, and `Mondrian-CRC` conformal calibration software & manuscript, see [`jonugos/flash-cellgemma`](https://github.com/jonugos/flash-cellgemma).
+Reproducible research codebase, canonical verification tables, publication figures, and preprint manuscript for *Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models* (auditing `google/cellgemma-e4b` across statistical formulation, knowledge-graph and cis-regulatory priors, demographic/clinical cohort confounding, `EquiCalib`, and translational target-safety gating; Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`, `v1.0.0` DOI `https://doi.org/10.5281/zenodo.24902488`).
+
+> **Companion Repository (`FlashCellGemma`):** For the standalone inference systems, single-pass logit readout, covariate-conditioned `UnifiedAssayDecoder`, and `Mondrian-CRC` conformal calibration software & manuscript, see [`jonugos/flash-cellgemma`](https://github.com/jonugos/flash-cellgemma) (`https://doi.org/10.5281/zenodo.24902490`).
 
 ## Repository Structure & Preprint Manuscript
 

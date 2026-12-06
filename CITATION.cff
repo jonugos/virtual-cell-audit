@@ -4,6 +4,7 @@ title: "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtua
 type: software
 license: MIT
 repository-code: "https://github.com/jonugos/virtual-cell-audit"
+doi: "10.5281/zenodo.24902487"
 authors:
   - family-names: Rocha-Gomes
     given-names: João
