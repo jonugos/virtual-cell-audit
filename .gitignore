@@ -1,0 +1,56 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Credentials, Internal Notices, & Environment Files
+.env*
+.licenses/
+KICKOFF_PROMPTS.md
+PROGRAM_CHARTER.md
+*.key
+*.pem
+
+# Raw Datasets, Weights, & Large Cached Artifacts (>20 MB)
+shared/data_cache/
+shared/hf_assets/*.json
+papers/*/data/
+*.h5ad
+*.npz
+*.pkl
+*.safetensors
+*.parquet
+*.tar
+*.gz
+*.zip
+*.bin
+
+# Third-Party Reference PDFs & Local Summaries (do not redistribute)
+shared/references/*.pdf
+shared/references/*.txt
+shared/references/AUDIT_SUMMARY.md
+
+# Oversized Intermediate Results CSVs & Render Scratch Files
+papers/01-residual-vs-capacity/results/factorial_condition_*metrics*.csv
+papers/01-residual-vs-capacity/results/partial_*.csv
+papers/04-polypharmacology-chromatin-priors/results/h3_poly_chromatin_test_predictions.csv
+papers/04-polypharmacology-chromatin-priors/results/h3_tahoe_norman_chromatin_matrix.csv
+papers/05-donor-ancestry-clinical-generalization/results/cellgemma_4bit_m5_generations.json
+papers/*/figures/*.html
+figures/_tmp_*
+_tmp_*
+
+# Local Notes & Retired Draft Tracks
+*.local.md
+papers/03-therapeutic-window-immunotherapy/manuscript/
+papers/03-therapeutic-window-immunotherapy/figures/
+papers/03-therapeutic-window-immunotherapy/src/run_tw_prime_screen.py
+papers/03-therapeutic-window-immunotherapy/src/analyze_tw_prime_results.py
+papers/03-therapeutic-window-immunotherapy/src/generate_figures.py
+papers/03-therapeutic-window-immunotherapy/src/curate_drug_library.py
+papers/03-therapeutic-window-immunotherapy/results/*
+!papers/03-therapeutic-window-immunotherapy/results/gse346114_hpa_verified_module.json
+!papers/03-therapeutic-window-immunotherapy/results/upenn_thyroid_empirical_summary.json

@@ -1,0 +1,226 @@
+{
+  "filtering_policy": "Strict SINGLE PROTEIN, assay_type='B', standard_relation='=', excluding cellular/tissue/reporter formats and non-kinase Kinobead co-precipitants; full multi-page ChEMBL pagination",
+  "s_comb_forensic_inversion": {
+    "n_kd_fixed": 19880,
+    "n_drug_postfilter_inferred": 1283.7,
+    "n_kd_joint_fit": 19880.0,
+    "n_drug_joint_fit": 1283.7,
+    "mae_s_comb_reconstruction": 0.0026,
+    "predicted_s_comb_at_fixed_n_kd": [
+      3.997,
+      3.153,
+      2.337,
+      2.303,
+      2.162,
+      1.967,
+      1.846,
+      1.77,
+      1.692,
+      1.469
+    ],
+    "rkd_1_asymptotic_s_comb_floor": 3.997
+  },
+  "table_a21_postmortem_factors": {
+    "factor_1_harmonic_singularity": {
+      "n_affected_in_top10": 1,
+      "compounds": [
+        "NVP-BHG712"
+      ],
+      "asymptotic_rkd1_s_comb_floor": 3.997
+    },
+    "factor_2_moa_inversion_and_prodrugs": {
+      "n_agonists_falsely_matched_to_knockdown": 3,
+      "agonists_in_top10": [
+        "Tesaglitazar",
+        "Prednisone",
+        "Tazarotene"
+      ],
+      "prodrugs_in_top10": [
+        "Prednisone",
+        "Tazarotene"
+      ],
+      "weak_genetic_zkd_lt_1p96_in_top10": 7
+    },
+    "factor_3_polypharmacology_and_sheddase": {
+      "sheddase_inhibitors_in_top10": [
+        "Marimastat"
+      ],
+      "marimastat_adam10_in_chembl": false,
+      "marimastat_sheddase_targets_in_chembl": "ADAM17(6.3nM,occ=1.000); MMP14(1.8nM,occ=1.000); MMP2(1.8nM,occ=1.000); MMP9(3.0nM,occ=1.000); MMP1(1.5nM,occ=1.000); MMP3(25.0nM,occ=0.999); MMP13(2.0nM,occ=1.000)",
+      "tpc1_cart_resistance_note": "Enhanced killing in B-CPAP (8.8% vs 80.5%) & IHH-4 (62.0% vs 225.2%); TPC-1 failed killing (101.5-104.0% tumor area despite 2.08x MFI shift)"
+    }
+  },
+  "cellgemma_prospective_ranking_diagnostics": {
+    "spearman_cellgemma_z_drug_vs_active_lines": {
+      "rho": -0.6325,
+      "p": 0.2522
+    },
+    "spearman_cellgemma_s_comb_vs_active_lines": {
+      "rho": 0.1054,
+      "p": 0.866
+    },
+    "top3_precision_s_comb": 0.3333,
+    "top3_precision_z_drug": 0.3333
+  },
+  "benchmark_24_drugs_dose_promiscuity": {
+    "mean_targets_occ50_at_0p05uM": 9.58,
+    "mean_targets_occ50_at_0p05uM_ci95": [
+      5.46,
+      15.09
+    ],
+    "mean_targets_occ50_at_0p5uM": 26.58,
+    "mean_targets_occ50_at_0p5uM_ci95": [
+      14.33,
+      40.84
+    ],
+    "mean_targets_occ50_at_5p0uM": 51.62,
+    "mean_targets_occ50_at_5p0uM_ci95": [
+      29.29,
+      78.42
+    ],
+    "mean_targets_occ50_at_10p0uM": 55.67,
+    "mean_targets_occ50_at_10p0uM_ci95": [
+      31.58,
+      84.42
+    ],
+    "median_targets_occ50_at_10p0uM": 24.5,
+    "frac_drugs_polypharmacological_ge3_targets_at_5uM": 0.9583,
+    "frac_drugs_polypharmacological_ge3_targets_at_10uM": 0.9583,
+    "wilcoxon_10uM_vs_0p05uM": {
+      "stat": 0.0,
+      "p": 2.6929243565254072e-05
+    }
+  },
+  "table_a21_reaudit_preview": [
+    {
+      "orig_rank": 1,
+      "compound": "NVP-BHG712",
+      "cg_target": "EPHA2",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 143,
+      "n_purified_occ50": 13,
+      "s_comb": 4.0,
+      "max_shed_occ": 0.0,
+      "wetlab": "Hit (3/3)",
+      "verdict": "Rank-1 Harmonic Singularity (EPHA2 r_KD=1, r_Drug=883) + Multi-Kinase Polypharmacology"
+    },
+    {
+      "orig_rank": 2,
+      "compound": "Tesaglitazar",
+      "cg_target": "PPARA",
+      "moa_sign": -1,
+      "is_prodrug": 0,
+      "n_occ50": 2,
+      "n_purified_occ50": 2,
+      "s_comb": 3.15,
+      "max_shed_occ": 0.0,
+      "wetlab": "No shift",
+      "verdict": "MoA Sign Inversion (Nuclear Receptor Agonist Matched to KD)"
+    },
+    {
+      "orig_rank": 3,
+      "compound": "TGX-221",
+      "cg_target": "PIK3CB",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 1,
+      "n_purified_occ50": 1,
+      "s_comb": 2.34,
+      "max_shed_occ": 0.0,
+      "wetlab": "No shift",
+      "verdict": "Sub-Threshold Genetic Knockdown Evidence (Z_KD < 1.96)"
+    },
+    {
+      "orig_rank": 4,
+      "compound": "Prednisone",
+      "cg_target": "NR3C1",
+      "moa_sign": -1,
+      "is_prodrug": 1,
+      "n_occ50": 5,
+      "n_purified_occ50": 5,
+      "s_comb": 2.3,
+      "max_shed_occ": 0.0,
+      "wetlab": "Not tested",
+      "verdict": "MoA Sign Inversion (Agonist vs KD) + Prodrug Bioactivation Barrier"
+    },
+    {
+      "orig_rank": 5,
+      "compound": "GO-6976",
+      "cg_target": "PRKD1",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 10,
+      "n_purified_occ50": 10,
+      "s_comb": 2.16,
+      "max_shed_occ": 0.0,
+      "wetlab": "Not tested",
+      "verdict": "Unverified / Context-Restricted Kinase Inhibitor"
+    },
+    {
+      "orig_rank": 6,
+      "compound": "GS-9973",
+      "cg_target": "SYK",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 7,
+      "n_purified_occ50": 7,
+      "s_comb": 1.97,
+      "max_shed_occ": 0.0,
+      "wetlab": "Not tested",
+      "verdict": "Sub-Threshold Genetic Knockdown Evidence (Z_KD < 1.96)"
+    },
+    {
+      "orig_rank": 7,
+      "compound": "Marimastat",
+      "cg_target": "MMP2",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 17,
+      "n_purified_occ50": 17,
+      "s_comb": 1.85,
+      "max_shed_occ": 0.9999,
+      "wetlab": "Hit (B-CPAP)",
+      "verdict": "Post-Translational Sheddase Inhibition (ADAM17/MMP2/MMP14/MMP9; 0 ADAM10 ChEMBL rows)"
+    },
+    {
+      "orig_rank": 8,
+      "compound": "DMH-1",
+      "cg_target": "BMPR1B",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 4,
+      "n_purified_occ50": 4,
+      "s_comb": 1.77,
+      "max_shed_occ": 0.0,
+      "wetlab": "Hit (B-CPAP)",
+      "verdict": "Multi-Paralogue BMP Type I Receptor Family Inhibition (ACVRL1/BMPR1B/ACVR1)"
+    },
+    {
+      "orig_rank": 9,
+      "compound": "Tazarotene",
+      "cg_target": "RARB",
+      "moa_sign": -1,
+      "is_prodrug": 1,
+      "n_occ50": 1,
+      "n_purified_occ50": 1,
+      "s_comb": 1.69,
+      "max_shed_occ": 0.0,
+      "wetlab": "Not tested",
+      "verdict": "MoA Sign Inversion (Agonist vs KD) + Prodrug Bioactivation Barrier"
+    },
+    {
+      "orig_rank": 10,
+      "compound": "FR-180204",
+      "cg_target": "MAPK3",
+      "moa_sign": 1,
+      "is_prodrug": 0,
+      "n_occ50": 3,
+      "n_purified_occ50": 3,
+      "s_comb": 1.47,
+      "max_shed_occ": 0.0,
+      "wetlab": "Not tested",
+      "verdict": "Sub-Threshold Genetic Knockdown Evidence (Z_KD < 1.96)"
+    }
+  ]
+}

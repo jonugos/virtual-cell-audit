@@ -1,0 +1,323 @@
+{
+  "pearson_delta": {
+    "CellGemma": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.42565625,
+      "benchmark_score_32": 0.42565625,
+      "normalized_recovery": 0.4892244752905812
+    },
+    "CellGemma_a1": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.40565625,
+      "benchmark_score_32": 0.40565625,
+      "normalized_recovery": 0.4665058264244446
+    },
+    "MLP_Residual": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.35175,
+      "benchmark_score_32": 0.35175,
+      "normalized_recovery": 0.40372367437786627
+    },
+    "Rhaister": {
+      "n_applicable": 13,
+      "mean_raw_applicable": 0.3633846153846155,
+      "benchmark_score_32": 0.147625,
+      "normalized_recovery": 0.4291978916146731
+    },
+    "MS": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.284875,
+      "benchmark_score_32": 0.284875,
+      "normalized_recovery": 0.32707315984328444
+    },
+    "TxPert": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.26633333333333337,
+      "benchmark_score_32": 0.24968749999999998,
+      "normalized_recovery": 0.308176901709877
+    },
+    "STATE_SE_600M": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.2386363636363636,
+      "benchmark_score_32": 0.08203125,
+      "normalized_recovery": 0.26954207933568214
+    },
+    "Tx1_3B": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.2369090909090909,
+      "benchmark_score_32": 0.08143750000000001,
+      "normalized_recovery": 0.2666003304210796
+    },
+    "GEARS": {
+      "n_applicable": 16,
+      "mean_raw_applicable": 0.22868750000000002,
+      "benchmark_score_32": 0.11434375,
+      "normalized_recovery": 0.25860314093617043
+    },
+    "scGPT": {
+      "n_applicable": 16,
+      "mean_raw_applicable": 0.1085,
+      "benchmark_score_32": 0.05425,
+      "normalized_recovery": 0.1279518785307677
+    },
+    "C2S_Scale_27B": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.1373125,
+      "benchmark_score_32": 0.1373125,
+      "normalized_recovery": 0.16182541128536324
+    },
+    "MLP": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.17536666666666667,
+      "benchmark_score_32": 0.16440624999999998,
+      "normalized_recovery": 0.20520491834911636
+    }
+  },
+  "degr2_k20": {
+    "CellGemma": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.817625,
+      "benchmark_score_32": 0.817625,
+      "normalized_recovery": 0.46575051113048893
+    },
+    "MLP_Residual": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.8005625,
+      "benchmark_score_32": 0.8005625,
+      "normalized_recovery": 0.41337092510961093
+    },
+    "Rhaister": {
+      "n_applicable": 13,
+      "mean_raw_applicable": 0.8222307692307692,
+      "benchmark_score_32": 0.33403125,
+      "normalized_recovery": 0.5160879914865659
+    },
+    "MS": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.79428125,
+      "benchmark_score_32": 0.79428125,
+      "normalized_recovery": 0.3889469637626958
+    },
+    "GEARS": {
+      "n_applicable": 16,
+      "mean_raw_applicable": 0.7864375,
+      "benchmark_score_32": 0.39321875,
+      "normalized_recovery": 0.0422130401873165
+    },
+    "TxPert": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.7111333333333334,
+      "benchmark_score_32": 0.6666875000000001,
+      "normalized_recovery": -0.011395694583311522
+    },
+    "STATE_SE_600M": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.7631818181818182,
+      "benchmark_score_32": 0.26234375,
+      "normalized_recovery": -0.034229966734263484
+    },
+    "C2S_Scale_27B": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.6427812500000001,
+      "benchmark_score_32": 0.6427812500000001,
+      "normalized_recovery": -0.21715145868780383
+    },
+    "Tx1_3B": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.6874545454545454,
+      "benchmark_score_32": 0.23631249999999998,
+      "normalized_recovery": -0.3902885291825328
+    },
+    "MLP": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.6257,
+      "benchmark_score_32": 0.58659375,
+      "normalized_recovery": -0.49288199664141785
+    },
+    "scGPT": {
+      "n_applicable": 16,
+      "mean_raw_applicable": -0.7225625,
+      "benchmark_score_32": -0.36128125,
+      "normalized_recovery": -7.894291775222773
+    }
+  },
+  "roc_auc": {
+    "scGPT": {
+      "n_applicable": 16,
+      "mean_raw_applicable": 0.691125,
+      "benchmark_score_32": 0.3455625,
+      "normalized_recovery": 0.4084375669329477
+    },
+    "Tx1_3B": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.6913636363636363,
+      "benchmark_score_32": 0.23765625,
+      "normalized_recovery": 0.3998008938812262
+    },
+    "STATE_SE_600M": {
+      "n_applicable": 11,
+      "mean_raw_applicable": 0.6790909090909091,
+      "benchmark_score_32": 0.23343750000000002,
+      "normalized_recovery": 0.3741778228791713
+    },
+    "MLP": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.6450333333333335,
+      "benchmark_score_32": 0.60471875,
+      "normalized_recovery": 0.3112396656217926
+    },
+    "C2S_Scale_27B": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.6352500000000001,
+      "benchmark_score_32": 0.6352500000000001,
+      "normalized_recovery": 0.2892876970315298
+    },
+    "Rhaister": {
+      "n_applicable": 13,
+      "mean_raw_applicable": 0.5752307692307692,
+      "benchmark_score_32": 0.2336875,
+      "normalized_recovery": 0.16450561270615205
+    },
+    "CellGemma": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.5435,
+      "benchmark_score_32": 0.5435,
+      "normalized_recovery": 0.0931312296827349
+    },
+    "MS": {
+      "n_applicable": 32,
+      "mean_raw_applicable": 0.53003125,
+      "benchmark_score_32": 0.53003125,
+      "normalized_recovery": 0.0633386537469135
+    },
+    "TxPert": {
+      "n_applicable": 30,
+      "mean_raw_applicable": 0.45580000000000004,
+      "benchmark_score_32": 0.42731250000000004,
+      "normalized_recovery": -0.09433403450216149
+    },
+    "GEARS": {
+      "n_applicable": 16,
+      "mean_raw_applicable": 0.4124375,
+      "benchmark_score_32": 0.20621875,
+      "normalized_recovery": -0.19592052851565822
+    }
+  },
+  "matched_30settings": {
+    "n_settings": 30,
+    "pearson_delta": {
+      "CellGemma": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.42693333333333333,
+        "benchmark_score_32": 0.42693333333333333,
+        "normalized_recovery": 0.49094622178687886
+      },
+      "CellGemma_a1": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.4055,
+        "benchmark_score_32": 0.4055,
+        "normalized_recovery": 0.4665984947005424
+      },
+      "MLP_Residual": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.3550333333333334,
+        "benchmark_score_32": 0.3550333333333334,
+        "normalized_recovery": 0.40771339344015206
+      },
+      "MS": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.2947666666666667,
+        "benchmark_score_32": 0.2947666666666667,
+        "normalized_recovery": 0.3386848349563812
+      },
+      "TxPert": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.26633333333333337,
+        "benchmark_score_32": 0.26633333333333337,
+        "normalized_recovery": 0.308176901709877
+      },
+      "MLP": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.17536666666666667,
+        "benchmark_score_32": 0.17536666666666667,
+        "normalized_recovery": 0.20520491834911636
+      },
+      "C2S_Scale_27B": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.13176666666666667,
+        "benchmark_score_32": 0.13176666666666667,
+        "normalized_recovery": 0.15597704245467955
+      }
+    },
+    "degr2_k20": {
+      "CellGemma": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.8431333333333332,
+        "benchmark_score_32": 0.8431333333333332,
+        "normalized_recovery": 0.4840534442065015
+      },
+      "MLP_Residual": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.8301,
+        "benchmark_score_32": 0.8301,
+        "normalized_recovery": 0.4375609676363974
+      },
+      "MS": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.8168666666666667,
+        "benchmark_score_32": 0.8168666666666667,
+        "normalized_recovery": 0.4004285182662188
+      },
+      "TxPert": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.7111333333333334,
+        "benchmark_score_32": 0.7111333333333334,
+        "normalized_recovery": -0.011395694583311522
+      },
+      "MLP": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.6257,
+        "benchmark_score_32": 0.6257,
+        "normalized_recovery": -0.49288199664141785
+      },
+      "C2S_Scale_27B": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.6703666666666668,
+        "benchmark_score_32": 0.6703666666666668,
+        "normalized_recovery": -0.22131144725602078
+      }
+    },
+    "roc_auc": {
+      "CellGemma": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.5533,
+        "benchmark_score_32": 0.5533,
+        "normalized_recovery": 0.11530517560113449
+      },
+      "MS": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.5326666666666666,
+        "benchmark_score_32": 0.5326666666666666,
+        "normalized_recovery": 0.07006590712599962
+      },
+      "TxPert": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.45580000000000004,
+        "benchmark_score_32": 0.45580000000000004,
+        "normalized_recovery": -0.09433403450216149
+      },
+      "MLP": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.6450333333333335,
+        "benchmark_score_32": 0.6450333333333335,
+        "normalized_recovery": 0.3112396656217926
+      },
+      "C2S_Scale_27B": {
+        "n_applicable": 30,
+        "mean_raw_applicable": 0.6347333333333333,
+        "benchmark_score_32": 0.6347333333333333,
+        "normalized_recovery": 0.28925636857598325
+      }
+    }
+  }
+}

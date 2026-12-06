@@ -1,0 +1,390 @@
+{
+  "n_vocab_genes": 19881,
+  "n_unique_prompt_edges": 298777,
+  "n_matched_unique_prompt_edges": 293630,
+  "edge_channel_breakdown": {
+    "comb_ge_700": 183644,
+    "has_textmining": 274223,
+    "comb_400_699_fallback": 109944,
+    "zero_physical_subnetwork": 143874,
+    "no_physical_ge_400": 175798,
+    "no_physical_ge_700": 223460,
+    "zero_experimental": 136865,
+    "zero_exp_and_db": 92882,
+    "pure_textmining_only": 32524,
+    "pure_tm_or_coexpr_only": 87198,
+    "rescued_over_threshold_by_textmining": 160405,
+    "rescued_over_threshold_by_tm_or_coexpr": 178165,
+    "unmapped_alias": 5147,
+    "comb_lt_400": 42
+  },
+  "edge_channel_fractions_of_matched": {
+    "comb_ge_700": 0.6254,
+    "has_textmining": 0.9339,
+    "comb_400_699_fallback": 0.3744,
+    "zero_physical_subnetwork": 0.49,
+    "no_physical_ge_400": 0.5987,
+    "no_physical_ge_700": 0.761,
+    "zero_experimental": 0.4661,
+    "zero_exp_and_db": 0.3163,
+    "pure_textmining_only": 0.1108,
+    "pure_tm_or_coexpr_only": 0.297,
+    "rescued_over_threshold_by_textmining": 0.5463,
+    "rescued_over_threshold_by_tm_or_coexpr": 0.6068,
+    "comb_lt_400": 0.0001
+  },
+  "edge_channel_fractions_ci95": {
+    "comb_ge_700": [
+      0.62368,
+      0.62718
+    ],
+    "has_textmining": [
+      0.93301,
+      0.93481
+    ],
+    "comb_400_699_fallback": [
+      0.37268,
+      0.37618
+    ],
+    "zero_physical_subnetwork": [
+      0.48818,
+      0.49179
+    ],
+    "no_physical_ge_400": [
+      0.59693,
+      0.60048
+    ],
+    "no_physical_ge_700": [
+      0.75948,
+      0.76257
+    ],
+    "zero_experimental": [
+      0.46431,
+      0.46792
+    ],
+    "zero_exp_and_db": [
+      0.31464,
+      0.31801
+    ],
+    "pure_textmining_only": [
+      0.10963,
+      0.1119
+    ],
+    "pure_tm_or_coexpr_only": [
+      0.29531,
+      0.29862
+    ],
+    "rescued_over_threshold_by_textmining": [
+      0.54448,
+      0.54808
+    ],
+    "rescued_over_threshold_by_tm_or_coexpr": [
+      0.605,
+      0.60853
+    ],
+    "comb_lt_400": [
+      0.0001,
+      0.00019
+    ]
+  },
+  "direct_partner_edge_audit": {
+    "all_direct": {
+      "n_matched": 270170,
+      "counts": {
+        "has_textmining": 254573,
+        "rescued_over_cutoff_by_tm": 133715,
+        "rescued_over_cutoff_by_tm_or_coexpr": 147560,
+        "pure_tm_or_coexpr_only": 75191,
+        "zero_physical_subnetwork": 121126,
+        "no_physical_ge_400": 145584,
+        "no_physical_ge_700": 185449
+      },
+      "fractions": {
+        "has_textmining": 0.9423,
+        "rescued_over_cutoff_by_tm": 0.4949,
+        "rescued_over_cutoff_by_tm_or_coexpr": 0.5462,
+        "pure_tm_or_coexpr_only": 0.2783,
+        "zero_physical_subnetwork": 0.4483,
+        "no_physical_ge_400": 0.5389,
+        "no_physical_ge_700": 0.6864
+      },
+      "ci95": {
+        "has_textmining": [
+          0.94139,
+          0.94315
+        ],
+        "rescued_over_cutoff_by_tm": [
+          0.49304,
+          0.49681
+        ],
+        "rescued_over_cutoff_by_tm_or_coexpr": [
+          0.5443,
+          0.54805
+        ],
+        "pure_tm_or_coexpr_only": [
+          0.27662,
+          0.28
+        ],
+        "zero_physical_subnetwork": [
+          0.44646,
+          0.45021
+        ],
+        "no_physical_ge_400": [
+          0.53698,
+          0.54074
+        ],
+        "no_physical_ge_700": [
+          0.68467,
+          0.68817
+        ]
+      }
+    },
+    "high_conf_tier_ge3_at_700": {
+      "n_matched": 189319,
+      "counts": {
+        "has_textmining": 183311,
+        "rescued_over_cutoff_by_tm": 76548,
+        "rescued_over_cutoff_by_tm_or_coexpr": 85558,
+        "pure_tm_or_coexpr_only": 31292,
+        "zero_physical_subnetwork": 58194,
+        "no_physical_ge_400": 73956,
+        "no_physical_ge_700": 105024
+      },
+      "fractions": {
+        "has_textmining": 0.9683,
+        "rescued_over_cutoff_by_tm": 0.4043,
+        "rescued_over_cutoff_by_tm_or_coexpr": 0.4519,
+        "pure_tm_or_coexpr_only": 0.1653,
+        "zero_physical_subnetwork": 0.3074,
+        "no_physical_ge_400": 0.3906,
+        "no_physical_ge_700": 0.5547
+      },
+      "ci95": {
+        "has_textmining": [
+          0.96748,
+          0.96905
+        ],
+        "rescued_over_cutoff_by_tm": [
+          0.40212,
+          0.40654
+        ],
+        "rescued_over_cutoff_by_tm_or_coexpr": [
+          0.44968,
+          0.45417
+        ],
+        "pure_tm_or_coexpr_only": [
+          0.16361,
+          0.16696
+        ],
+        "zero_physical_subnetwork": [
+          0.30531,
+          0.30946
+        ],
+        "no_physical_ge_400": [
+          0.38844,
+          0.39284
+        ],
+        "no_physical_ge_700": [
+          0.55251,
+          0.55698
+        ]
+      }
+    },
+    "fallback_tier_lt3_at_700": {
+      "n_matched": 80851,
+      "counts": {
+        "has_textmining": 71262,
+        "no_physical_ge_400": 71628,
+        "no_physical_ge_700": 80425,
+        "rescued_over_cutoff_by_tm": 57167,
+        "rescued_over_cutoff_by_tm_or_coexpr": 62002,
+        "pure_tm_or_coexpr_only": 43899,
+        "zero_physical_subnetwork": 62932
+      },
+      "fractions": {
+        "has_textmining": 0.8814,
+        "no_physical_ge_400": 0.8859,
+        "no_physical_ge_700": 0.9947,
+        "rescued_over_cutoff_by_tm": 0.7071,
+        "rescued_over_cutoff_by_tm_or_coexpr": 0.7669,
+        "pure_tm_or_coexpr_only": 0.543,
+        "zero_physical_subnetwork": 0.7784
+      },
+      "ci95": {
+        "has_textmining": [
+          0.87917,
+          0.88363
+        ],
+        "no_physical_ge_400": [
+          0.88373,
+          0.88812
+        ],
+        "no_physical_ge_700": [
+          0.99423,
+          0.99523
+        ],
+        "rescued_over_cutoff_by_tm": [
+          0.70393,
+          0.7102
+        ],
+        "rescued_over_cutoff_by_tm_or_coexpr": [
+          0.76395,
+          0.76978
+        ],
+        "pure_tm_or_coexpr_only": [
+          0.53953,
+          0.5464
+        ],
+        "zero_physical_subnetwork": [
+          0.77551,
+          0.78123
+        ]
+      }
+    }
+  },
+  "secondary_partner_edge_audit": {
+    "n_matched": 961678,
+    "counts": {
+      "has_textmining": 930171,
+      "rescued_over_400_by_tm_or_coexpr": 233461,
+      "zero_physical_subnetwork": 281704,
+      "no_physical_ge_400": 347134,
+      "pure_tm_or_coexpr_only": 138502,
+      "rescued_over_400_by_tm": 189508
+    },
+    "fractions": {
+      "has_textmining": 0.9672,
+      "rescued_over_400_by_tm_or_coexpr": 0.2428,
+      "zero_physical_subnetwork": 0.2929,
+      "no_physical_ge_400": 0.361,
+      "pure_tm_or_coexpr_only": 0.144,
+      "rescued_over_400_by_tm": 0.1971
+    },
+    "ci95": {
+      "has_textmining": [
+        0.96688,
+        0.96759
+      ],
+      "rescued_over_400_by_tm_or_coexpr": [
+        0.24191,
+        0.24362
+      ],
+      "zero_physical_subnetwork": [
+        0.29202,
+        0.29384
+      ],
+      "no_physical_ge_400": [
+        0.36001,
+        0.36193
+      ],
+      "pure_tm_or_coexpr_only": [
+        0.14332,
+        0.14472
+      ],
+      "rescued_over_400_by_tm": [
+        0.19626,
+        0.19785
+      ]
+    }
+  },
+  "mean_channel_score_across_prompt_edges": {
+    "neighborhood": 0.0039,
+    "fusion": 0.0028,
+    "cooccurence": 0.0061,
+    "coexpression": 0.1335,
+    "experimental": 0.2334,
+    "database": 0.2502,
+    "textmining": 0.467
+  },
+  "gene_level_summary": {
+    "isolated_zero_partners_orig": 678,
+    "isolated_zero_partners_no_tm": 2676,
+    "isolated_zero_partners_phys_only": 4358,
+    "starved_lt3_partners_orig": 831,
+    "starved_lt3_partners_no_tm": 4731,
+    "starved_lt3_partners_phys_only": 7413,
+    "used_fallback_400_orig": 5975,
+    "genes_lt3_full700_string": 6620,
+    "dark_proteome_definition": "NCBI gene2pubmed citation decile D1 (0-8 papers, median 4.0, n=1988); D1-D4 under-studied (<=36 papers)",
+    "mean_frac_direct_zero_phys": 0.4823,
+    "mean_frac_direct_zero_phys_ci95": [
+      0.4768,
+      0.4875
+    ],
+    "gini_pubmed_citations": 0.7189,
+    "gini_string_deg_full_700": 0.7045,
+    "gini_string_deg_phys_700": 0.8235,
+    "gini_prompt_words_orig": 0.4812,
+    "gini_prompt_words_phys_only": 0.7189
+  },
+  "correlations_and_tests": {
+    "spearman_pubmed_vs_prompt_words": {
+      "rho": 0.4278,
+      "p": 0.0
+    },
+    "spearman_pubmed_vs_string_deg700": {
+      "rho": 0.723,
+      "p": 0.0
+    },
+    "spearman_pubmed_vs_phys_deg700": {
+      "rho": 0.6493,
+      "p": 0.0
+    },
+    "wilcoxon_partners_orig_vs_no_tm": {
+      "stat": 13497356.0,
+      "p": 0.0
+    },
+    "wilcoxon_partners_orig_vs_phys_only": {
+      "stat": 6913098.0,
+      "p": 0.0
+    }
+  },
+  "decile_1_vs_10": {
+    "decile_1": {
+      "pubmed_decile": 1,
+      "n_genes": 1988,
+      "pubmed_min": 0,
+      "pubmed_median": 4.0,
+      "pubmed_max": 8,
+      "mean_prompt_words_orig": 108.63,
+      "mean_prompt_words_phys_only": 20.15,
+      "mean_partners_orig": 8.87,
+      "mean_partners_phys_only": 1.09,
+      "fallback_400_rate": 0.6026,
+      "frac_direct_edges_zero_physical": 0.8418,
+      "frac_direct_edges_zero_physical_ci_lo": 0.8248,
+      "frac_direct_edges_zero_physical_ci_hi": 0.8571,
+      "frac_direct_edges_rescued_by_tm": 0.6337,
+      "starved_lt3_partners_orig": 0.2973,
+      "starved_lt3_partners_phys_only": 0.9004,
+      "starved_lt3_partners_phys_only_ci_lo": 0.8873,
+      "starved_lt3_partners_phys_only_ci_hi": 0.9135,
+      "isolated_zero_partners_phys_only": 0.8114,
+      "isolated_zero_partners_phys_only_ci_lo": 0.7958,
+      "isolated_zero_partners_phys_only_ci_hi": 0.828
+    },
+    "decile_10": {
+      "pubmed_decile": 10,
+      "n_genes": 1989,
+      "pubmed_min": 302,
+      "pubmed_median": 525.0,
+      "pubmed_max": 20407,
+      "mean_prompt_words_orig": 292.3,
+      "mean_prompt_words_phys_only": 184.95,
+      "mean_partners_orig": 18.93,
+      "mean_partners_phys_only": 13.21,
+      "fallback_400_rate": 0.0075,
+      "frac_direct_edges_zero_physical": 0.2386,
+      "frac_direct_edges_zero_physical_ci_lo": 0.2277,
+      "frac_direct_edges_zero_physical_ci_hi": 0.2497,
+      "frac_direct_edges_rescued_by_tm": 0.4043,
+      "starved_lt3_partners_orig": 0.0035,
+      "starved_lt3_partners_phys_only": 0.0312,
+      "starved_lt3_partners_phys_only_ci_lo": 0.0236,
+      "starved_lt3_partners_phys_only_ci_hi": 0.0387,
+      "isolated_zero_partners_phys_only": 0.0106,
+      "isolated_zero_partners_phys_only_ci_lo": 0.0065,
+      "isolated_zero_partners_phys_only_ci_hi": 0.0151
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "BCPAP": {
+    "GPNMB_TPM_mean_sd": "12.91 \u00b1 0.76",
+    "TIMP3_TPM_mean_sd": "0.24 \u00b1 0.08",
+    "ADAM10_TPM_mean_sd": "73.97 \u00b1 14.49",
+    "TIMP3_to_ADAM10_ratio": 0.0033,
+    "BCL2L1_TPM_mean_sd": "102.10 \u00b1 4.31",
+    "PVR_TPM_mean_sd": "45.01 \u00b1 2.42",
+    "BIRC3_TPM_mean_sd": "6.79 \u00b1 1.75",
+    "RET_TPM_mean_sd": "0.00 \u00b1 0.00",
+    "PPARA_TPM_mean_sd": "3.70 \u00b1 1.11",
+    "net_shedding_hazard_log2": 5.672,
+    "basal_S_cytolytic": -0.0249
+  },
+  "IHH4": {
+    "GPNMB_TPM_mean_sd": "0.51 \u00b1 0.33",
+    "TIMP3_TPM_mean_sd": "0.00 \u00b1 0.00",
+    "ADAM10_TPM_mean_sd": "22.91 \u00b1 5.30",
+    "TIMP3_to_ADAM10_ratio": 0.0,
+    "BCL2L1_TPM_mean_sd": "33.70 \u00b1 2.24",
+    "PVR_TPM_mean_sd": "40.00 \u00b1 4.72",
+    "BIRC3_TPM_mean_sd": "9.19 \u00b1 0.81",
+    "RET_TPM_mean_sd": "0.00 \u00b1 0.00",
+    "PPARA_TPM_mean_sd": "1.62 \u00b1 0.42",
+    "net_shedding_hazard_log2": 5.209,
+    "basal_S_cytolytic": -0.0272
+  },
+  "TPC1": {
+    "GPNMB_TPM_mean_sd": "0.00 \u00b1 0.00",
+    "TIMP3_TPM_mean_sd": "0.00 \u00b1 0.00",
+    "ADAM10_TPM_mean_sd": "75.44 \u00b1 3.08",
+    "TIMP3_to_ADAM10_ratio": 0.0,
+    "BCL2L1_TPM_mean_sd": "95.32 \u00b1 1.27",
+    "PVR_TPM_mean_sd": "116.83 \u00b1 7.40",
+    "BIRC3_TPM_mean_sd": "16.57 \u00b1 1.17",
+    "RET_TPM_mean_sd": "13.41 \u00b1 0.38",
+    "PPARA_TPM_mean_sd": "3.42 \u00b1 0.38",
+    "net_shedding_hazard_log2": 6.054,
+    "basal_S_cytolytic": -0.0287
+  },
+  "FTC133": {
+    "GPNMB_TPM_mean_sd": "373.64 \u00b1 3.53",
+    "TIMP3_TPM_mean_sd": "180.73 \u00b1 8.50",
+    "ADAM10_TPM_mean_sd": "101.50 \u00b1 20.05",
+    "TIMP3_to_ADAM10_ratio": 1.7806,
+    "BCL2L1_TPM_mean_sd": "60.81 \u00b1 1.65",
+    "PVR_TPM_mean_sd": "89.80 \u00b1 5.97",
+    "BIRC3_TPM_mean_sd": "3.08 \u00b1 0.72",
+    "RET_TPM_mean_sd": "0.13 \u00b1 0.09",
+    "PPARA_TPM_mean_sd": "4.79 \u00b1 1.82",
+    "net_shedding_hazard_log2": 3.467,
+    "basal_S_cytolytic": -0.02
+  }
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these forensic audit scripts, verified tables, or manuscripts, please cite the article below."
+title: "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models"
+type: software
+license: MIT
+repository-code: "https://github.com/jonugos/virtual-cell-audit"
+authors:
+  - family-names: Rocha-Gomes
+    given-names: João
+    email: jngomes@med.up.pt
+    affiliation: "RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal"
+keywords:
+  - single-cell perturbation modeling
+  - virtual cell foundation models
+  - CellGemma
+  - algorithmic fairness
+  - polypharmacology
+  - chromatin accessibility
+references:
+  - type: article
+    title: "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models"
+    authors:
+      - family-names: Rocha-Gomes
+        given-names: João
+    year: 2026
+  - type: article
+    title: "FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models"
+    authors:
+      - family-names: Rocha-Gomes
+        given-names: João
+    year: 2026

@@ -1,0 +1,13 @@
+drug,concentration_uM,moa_fine,is_hdac,n_up_calls_emitted,n_up_calls_on_silent_closed_loci,n_false_positives_on_silent_closed_loci,silent_call_false_positive_rate,precision_ungated_cellgemma,precision_chromatin_gated_cellgemma,delta_precision,decoded_top100_closed_calls,decoded_top100_closed_fps,decoded_top100_closed_fpr,decoded_top100_prec_ungated,decoded_top100_prec_gated
+4EGI-1,0.05000000074505806,Protein synthesis inhibitor,0,24,0,0,0.0,0.125,0.125,0.0,0,0,0.0,0.31,0.31
+9-ING-41,0.05000000074505806,GSK3 inhibitor,0,24,0,0,0.0,0.4583,0.4583,0.0,0,0,0.0,0.25,0.25
+APTO-253,0.05000000074505806,unclear,0,24,0,0,0.0,0.5833,0.5833,0.0,0,0,0.0,0.36,0.36
+AT7519,0.05000000074505806,CDK inhibitor,0,24,0,0,0.0,0.375,0.375,0.0,0,0,0.0,0.42,0.42
+AZD-7648,0.05000000074505806,DNA synthesis/repair inhibitor,0,24,0,0,0.0,0.75,0.75,0.0,0,0,0.0,0.45,0.45
+AZD-8055,0.05000000074505806,MTOR inhibitor,0,24,0,0,0.0,0.5417,0.5417,0.0,0,0,0.0,0.46,0.46
+AZD1390,0.05000000074505806,unclear,0,24,0,0,0.0,0.75,0.75,0.0,0,0,0.0,0.35,0.35
+AZD2858,0.05000000074505806,GSK3 inhibitor,0,24,0,0,0.0,0.375,0.375,0.0,0,0,0.0,0.44,0.44
+Abemaciclib,0.05000000074505806,CDK inhibitor,0,24,0,0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0
+Adagrasib,0.05000000074505806,RAS inhibitor,0,24,0,0,0.0,0.375,0.375,0.0,0,0,0.0,0.29,0.29
+Afatinib,0.05000000074505806,EGFR/ERBB inhibitor,0,24,0,0,0.0,0.6667,0.6667,0.0,0,0,0.0,0.3,0.3
+Alpelisib,0.05000000074505806,PI3K/AKT inhibitor,0,24,0,0,0.0,0.4583,0.4583,0.0,0,0,0.0,0.43,0.43

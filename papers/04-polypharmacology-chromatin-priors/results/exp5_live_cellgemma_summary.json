@@ -1,0 +1,248 @@
+{
+  "gpu_info": {
+    "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "total_mib": 8151,
+    "used_mib": 0,
+    "free_mib": 7899
+  },
+  "total_cached_llm_generations": 99,
+  "exp5a_live_kg_ablation": {
+    "n_genes": 16,
+    "hub_d9_10_mean_res_pearson": {
+      "orig_kg": 0.2179,
+      "no_tm_kg": 0.2181,
+      "phys_only_kg": 0.1593,
+      "no_kg": 0.1304
+    },
+    "hub_d9_10_mean_res_pearson_ci95": {
+      "orig_kg": [
+        0.11,
+        0.3148
+      ],
+      "no_tm_kg": [
+        0.098,
+        0.3361
+      ],
+      "phys_only_kg": [
+        0.0751,
+        0.2329
+      ],
+      "no_kg": [
+        0.0513,
+        0.2031
+      ]
+    },
+    "understudied_d1_4_mean_res_pearson": {
+      "orig_kg": 0.1406,
+      "no_tm_kg": 0.1188,
+      "phys_only_kg": 0.1283,
+      "no_kg": 0.1452
+    },
+    "understudied_d1_4_mean_res_pearson_ci95": {
+      "orig_kg": [
+        0.0814,
+        0.2099
+      ],
+      "no_tm_kg": [
+        0.0404,
+        0.2043
+      ],
+      "phys_only_kg": [
+        0.0598,
+        0.2026
+      ],
+      "no_kg": [
+        0.053,
+        0.2419
+      ]
+    },
+    "hub_d9_10_emitted_res_pearson": {
+      "orig_kg": 0.6784,
+      "no_tm_kg": 0.6284,
+      "phys_only_kg": 0.6087,
+      "no_kg": 0.4752
+    },
+    "hub_d9_10_emitted_res_pearson_ci95": {
+      "orig_kg": [
+        0.3931,
+        0.8547
+      ],
+      "no_tm_kg": [
+        0.3751,
+        0.8281
+      ],
+      "phys_only_kg": [
+        0.2964,
+        0.8472
+      ],
+      "no_kg": [
+        0.1646,
+        0.7492
+      ]
+    },
+    "understudied_d1_4_emitted_res_pearson": {
+      "orig_kg": 0.5604,
+      "no_tm_kg": 0.4387,
+      "phys_only_kg": 0.5215,
+      "no_kg": 0.4184
+    },
+    "understudied_d1_4_emitted_res_pearson_ci95": {
+      "orig_kg": [
+        0.3639,
+        0.7542
+      ],
+      "no_tm_kg": [
+        0.1094,
+        0.7275
+      ],
+      "phys_only_kg": [
+        0.2799,
+        0.7491
+      ],
+      "no_kg": [
+        0.0558,
+        0.7423
+      ]
+    },
+    "hub_d9_10_deg100_hits_orig_kg": 14.75,
+    "hub_d9_10_deg100_hits_orig_kg_ci95": [
+      6.875,
+      22.1312
+    ],
+    "understudied_d1_4_deg100_hits_orig_kg": 9.5,
+    "understudied_d1_4_deg100_hits_orig_kg_ci95": [
+      5.5,
+      14.125
+    ],
+    "wilcoxon_p_orig_gt_nokg": 0.087677001953125,
+    "mannwhitney_p_hub_gt_understudied": 0.1393162393162393
+  },
+  "exp5b_live_a21_polypharmacology": [
+    {
+      "compound": "NVP-BHG712",
+      "concentration": "2.5 uM",
+      "primary_target": "EPHA2",
+      "multi_targets_evaluated": "EPHA2;EPHB4;RAF1;SRC;ABL1",
+      "n_up_emitted": 24,
+      "n_down_emitted": 24,
+      "gpnmb_lfc_single_cell0": 0.0004,
+      "residual_corr_1to1_target_kd": 0.2151,
+      "ci95_1to1_lo": 0.1077,
+      "ci95_1to1_hi": 0.3284,
+      "residual_corr_poly_multitarget_kd": 0.1996,
+      "ci95_poly_lo": 0.1044,
+      "ci95_poly_hi": 0.298,
+      "delta_corr_poly_minus_1to1": -0.0156,
+      "ci95_delta_lo": -0.0789,
+      "ci95_delta_hi": 0.0508,
+      "top50_jaccard_primary_kd": 0.1163
+    },
+    {
+      "compound": "Tesaglitazar",
+      "concentration": "100 uM",
+      "primary_target": "PPARA",
+      "multi_targets_evaluated": "PPARA;PPARG",
+      "n_up_emitted": 24,
+      "n_down_emitted": 24,
+      "gpnmb_lfc_single_cell0": 0.0004,
+      "residual_corr_1to1_target_kd": 0.1635,
+      "ci95_1to1_lo": 0.0629,
+      "ci95_1to1_hi": 0.2784,
+      "residual_corr_poly_multitarget_kd": 0.1476,
+      "ci95_poly_lo": 0.0528,
+      "ci95_poly_hi": 0.2568,
+      "delta_corr_poly_minus_1to1": -0.0159,
+      "ci95_delta_lo": -0.0753,
+      "ci95_delta_hi": 0.0581,
+      "top50_jaccard_primary_kd": 0.0795
+    },
+    {
+      "compound": "TGX-221",
+      "concentration": "2 uM",
+      "primary_target": "PIK3CB",
+      "multi_targets_evaluated": "PIK3CB",
+      "n_up_emitted": 24,
+      "n_down_emitted": 24,
+      "gpnmb_lfc_single_cell0": 0.0004,
+      "residual_corr_1to1_target_kd": 0.0389,
+      "ci95_1to1_lo": -0.0,
+      "ci95_1to1_hi": 0.0972,
+      "residual_corr_poly_multitarget_kd": 0.0389,
+      "ci95_poly_lo": -0.0,
+      "ci95_poly_hi": 0.0972,
+      "delta_corr_poly_minus_1to1": 0.0,
+      "ci95_delta_lo": -0.0,
+      "ci95_delta_hi": 0.0,
+      "top50_jaccard_primary_kd": 0.0213
+    },
+    {
+      "compound": "Marimastat",
+      "concentration": "20 uM",
+      "primary_target": "MMP2",
+      "multi_targets_evaluated": "MMP2;ADAM17;MMP14",
+      "n_up_emitted": 24,
+      "n_down_emitted": 24,
+      "gpnmb_lfc_single_cell0": 0.0004,
+      "residual_corr_1to1_target_kd": 0.0711,
+      "ci95_1to1_lo": 0.0146,
+      "ci95_1to1_hi": 0.1459,
+      "residual_corr_poly_multitarget_kd": 0.1541,
+      "ci95_poly_lo": 0.0778,
+      "ci95_poly_hi": 0.2439,
+      "delta_corr_poly_minus_1to1": 0.0831,
+      "ci95_delta_lo": 0.0167,
+      "ci95_delta_hi": 0.1544,
+      "top50_jaccard_primary_kd": 0.0435
+    },
+    {
+      "compound": "DMH-1",
+      "concentration": "10 uM",
+      "primary_target": "BMPR1B",
+      "multi_targets_evaluated": "BMPR1B;ACVR1;BMPR1A;ACVRL1",
+      "n_up_emitted": 24,
+      "n_down_emitted": 24,
+      "gpnmb_lfc_single_cell0": 0.0004,
+      "residual_corr_1to1_target_kd": -0.0068,
+      "ci95_1to1_lo": -0.1298,
+      "ci95_1to1_hi": 0.11,
+      "residual_corr_poly_multitarget_kd": 0.1503,
+      "ci95_poly_lo": 0.0668,
+      "ci95_poly_hi": 0.2475,
+      "delta_corr_poly_minus_1to1": 0.1571,
+      "ci95_delta_lo": 0.0632,
+      "ci95_delta_hi": 0.2586,
+      "top50_jaccard_primary_kd": 0.0549
+    }
+  ],
+  "exp5c_live_chromatin_gate": {
+    "n_conditions": 12,
+    "stage1_greedy_tokens_total_up_calls": 288,
+    "total_silent_closed_up_calls": 0,
+    "total_false_positives_on_silent_closed": 0,
+    "overall_silent_closed_false_positive_rate": 0.0,
+    "mean_precision_ungated": 0.4549,
+    "mean_precision_ungated_ci95": [
+      0.3264,
+      0.5729
+    ],
+    "mean_precision_chromatin_gated": 0.4549,
+    "mean_precision_chromatin_gated_ci95": [
+      0.3264,
+      0.5729
+    ],
+    "wilcoxon_p_gated_gt_ungated": 1.0,
+    "stage2_decoded_top100_closed_calls": 0,
+    "stage2_decoded_top100_closed_fps": 0,
+    "stage2_decoded_top100_closed_fpr": 0.0,
+    "stage2_decoded_top100_prec_ungated": 0.3383,
+    "stage2_decoded_top100_prec_ungated_ci95": [
+      0.2683,
+      0.4008
+    ],
+    "stage2_decoded_top100_prec_gated": 0.3383,
+    "stage2_decoded_top100_prec_gated_ci95": [
+      0.2683,
+      0.4008
+    ]
+  }
+}

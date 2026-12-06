@@ -1,0 +1,749 @@
+{
+  "provenance": {
+    "thyroid_rnaseq": "GSE346114 / PRJNA1523101 (Baker Lab, University of Pennsylvania, Sep 2026; n=3 replicates/line)",
+    "healthy_vital_organs": "Human Protein Atlas v24 Single-Cell Type Consensus (rna_single_cell_type.tsv.zip, nCPM)",
+    "reference_report": "Wang, E. et al., CellGemma Technical Report (Dec 1, 2026)"
+  },
+  "gse346114_key_genes_mean_tpm": {
+    "GPNMB": {
+      "FTC133": 373.637,
+      "BCPAP": 12.907,
+      "IHH4": 0.507,
+      "TPC1": 0.0
+    },
+    "TIMP3": {
+      "FTC133": 180.73,
+      "BCPAP": 0.243,
+      "IHH4": 0.0,
+      "TPC1": 0.0
+    },
+    "ADAM10": {
+      "FTC133": 101.497,
+      "BCPAP": 73.973,
+      "IHH4": 22.913,
+      "TPC1": 75.437
+    },
+    "ADAM17": {
+      "FTC133": 17.43,
+      "BCPAP": 13.88,
+      "IHH4": 18.937,
+      "TPC1": 19.62
+    },
+    "MMP14": {
+      "FTC133": 1801.977,
+      "BCPAP": 165.613,
+      "IHH4": 110.333,
+      "TPC1": 187.123
+    },
+    "PVR": {
+      "FTC133": 89.797,
+      "BCPAP": 45.007,
+      "IHH4": 40.0,
+      "TPC1": 116.827
+    },
+    "BCL2L1": {
+      "FTC133": 60.81,
+      "BCPAP": 102.097,
+      "IHH4": 33.7,
+      "TPC1": 95.317
+    },
+    "BIRC3": {
+      "FTC133": 3.083,
+      "BCPAP": 6.79,
+      "IHH4": 9.19,
+      "TPC1": 16.57
+    },
+    "MCL1": {
+      "FTC133": 104.833,
+      "BCPAP": 150.433,
+      "IHH4": 439.903,
+      "TPC1": 173.547
+    },
+    "CD274": {
+      "FTC133": 3.877,
+      "BCPAP": 37.01,
+      "IHH4": 8.48,
+      "TPC1": 5.127
+    },
+    "RET": {
+      "FTC133": 0.13,
+      "BCPAP": 0.0,
+      "IHH4": 0.0,
+      "TPC1": 13.407
+    },
+    "CCDC6": {
+      "FTC133": 15.97,
+      "BCPAP": 20.14,
+      "IHH4": 10.043,
+      "TPC1": 0.95
+    },
+    "EPHA2": {
+      "FTC133": 32.623,
+      "BCPAP": 72.22,
+      "IHH4": 41.05,
+      "TPC1": 87.717
+    },
+    "FAS": {
+      "FTC133": 48.613,
+      "BCPAP": 9.623,
+      "IHH4": 4.3,
+      "TPC1": 15.74
+    },
+    "ICAM1": {
+      "FTC133": 0.0,
+      "BCPAP": 1.44,
+      "IHH4": 5.75,
+      "TPC1": 5.16
+    },
+    "PPARA": {
+      "FTC133": 4.79,
+      "BCPAP": 3.7,
+      "IHH4": 1.617,
+      "TPC1": 3.42
+    },
+    "PIK3CB": {
+      "FTC133": 13.317,
+      "BCPAP": 11.493,
+      "IHH4": 14.117,
+      "TPC1": 23.7
+    },
+    "BMPR1B": {
+      "FTC133": 0.023,
+      "BCPAP": 0.703,
+      "IHH4": 0.033,
+      "TPC1": 0.637
+    }
+  },
+  "gse346114_timp3_to_adam10_ratio": {
+    "FTC133": 1.7806,
+    "BCPAP": 0.0033,
+    "IHH4": 0.0,
+    "TPC1": 0.0
+  },
+  "hpa_v24_single_cell_vital_ncpm": {
+    "ACVR1": {
+      "lung_alveolar": 47.2,
+      "heart_cardiomyocyte": 70.6,
+      "liver_hepatocyte": 58.7,
+      "kidney_renal": 227.5,
+      "brain_cns": 39.9,
+      "mucosal_barrier_myeloid": 40.7
+    },
+    "ADAM10": {
+      "lung_alveolar": 71.9,
+      "heart_cardiomyocyte": 240.1,
+      "liver_hepatocyte": 64.4,
+      "kidney_renal": 157.6,
+      "brain_cns": 104.6,
+      "mucosal_barrier_myeloid": 175.1
+    },
+    "ADAM17": {
+      "lung_alveolar": 142.4,
+      "heart_cardiomyocyte": 73.9,
+      "liver_hepatocyte": 25.3,
+      "kidney_renal": 60.1,
+      "brain_cns": 57.6,
+      "mucosal_barrier_myeloid": 280.1
+    },
+    "BACE1": {
+      "lung_alveolar": 17.2,
+      "heart_cardiomyocyte": 11.8,
+      "liver_hepatocyte": 53.3,
+      "kidney_renal": 21.1,
+      "brain_cns": 27.4,
+      "mucosal_barrier_myeloid": 19.0
+    },
+    "BAK1": {
+      "lung_alveolar": 3.2,
+      "heart_cardiomyocyte": 10.6,
+      "liver_hepatocyte": 4.0,
+      "kidney_renal": 2.3,
+      "brain_cns": 3.3,
+      "mucosal_barrier_myeloid": 11.7
+    },
+    "BAX": {
+      "lung_alveolar": 84.8,
+      "heart_cardiomyocyte": 7.9,
+      "liver_hepatocyte": 31.0,
+      "kidney_renal": 21.4,
+      "brain_cns": 12.5,
+      "mucosal_barrier_myeloid": 105.2
+    },
+    "BBC3": {
+      "lung_alveolar": 8.3,
+      "heart_cardiomyocyte": 2.9,
+      "liver_hepatocyte": 3.6,
+      "kidney_renal": 3.2,
+      "brain_cns": 2.8,
+      "mucosal_barrier_myeloid": 11.0
+    },
+    "BCL2": {
+      "lung_alveolar": 13.6,
+      "heart_cardiomyocyte": 76.6,
+      "liver_hepatocyte": 4.0,
+      "kidney_renal": 603.1,
+      "brain_cns": 637.8,
+      "mucosal_barrier_myeloid": 241.4
+    },
+    "BCL2L1": {
+      "lung_alveolar": 211.0,
+      "heart_cardiomyocyte": 49.9,
+      "liver_hepatocyte": 69.4,
+      "kidney_renal": 196.1,
+      "brain_cns": 34.9,
+      "mucosal_barrier_myeloid": 87.1
+    },
+    "BCL2L11": {
+      "lung_alveolar": 20.8,
+      "heart_cardiomyocyte": 10.0,
+      "liver_hepatocyte": 15.7,
+      "kidney_renal": 34.4,
+      "brain_cns": 4.2,
+      "mucosal_barrier_myeloid": 54.1
+    },
+    "BID": {
+      "lung_alveolar": 8.3,
+      "heart_cardiomyocyte": 3.9,
+      "liver_hepatocyte": 61.9,
+      "kidney_renal": 10.6,
+      "brain_cns": 19.7,
+      "mucosal_barrier_myeloid": 167.2
+    },
+    "BIRC2": {
+      "lung_alveolar": 40.7,
+      "heart_cardiomyocyte": 67.2,
+      "liver_hepatocyte": 223.7,
+      "kidney_renal": 57.6,
+      "brain_cns": 33.0,
+      "mucosal_barrier_myeloid": 84.2
+    },
+    "BIRC3": {
+      "lung_alveolar": 191.8,
+      "heart_cardiomyocyte": 10.7,
+      "liver_hepatocyte": 4.8,
+      "kidney_renal": 20.9,
+      "brain_cns": 0.9,
+      "mucosal_barrier_myeloid": 121.8
+    },
+    "BMPR1A": {
+      "lung_alveolar": 93.2,
+      "heart_cardiomyocyte": 396.0,
+      "liver_hepatocyte": 32.7,
+      "kidney_renal": 164.5,
+      "brain_cns": 282.1,
+      "mucosal_barrier_myeloid": 41.6
+    },
+    "BMPR1B": {
+      "lung_alveolar": 1.3,
+      "heart_cardiomyocyte": 47.5,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 19.5,
+      "brain_cns": 740.4,
+      "mucosal_barrier_myeloid": 3.0
+    },
+    "BRAF": {
+      "lung_alveolar": 520.7,
+      "heart_cardiomyocyte": 319.5,
+      "liver_hepatocyte": 111.0,
+      "kidney_renal": 277.5,
+      "brain_cns": 244.3,
+      "mucosal_barrier_myeloid": 249.3
+    },
+    "CASP8": {
+      "lung_alveolar": 29.4,
+      "heart_cardiomyocyte": 15.4,
+      "liver_hepatocyte": 22.4,
+      "kidney_renal": 47.5,
+      "brain_cns": 2.2,
+      "mucosal_barrier_myeloid": 42.7
+    },
+    "CCDC6": {
+      "lung_alveolar": 127.9,
+      "heart_cardiomyocyte": 77.7,
+      "liver_hepatocyte": 41.7,
+      "kidney_renal": 127.4,
+      "brain_cns": 90.3,
+      "mucosal_barrier_myeloid": 64.0
+    },
+    "CD274": {
+      "lung_alveolar": 11.4,
+      "heart_cardiomyocyte": 26.0,
+      "liver_hepatocyte": 0.9,
+      "kidney_renal": 0.8,
+      "brain_cns": 0.9,
+      "mucosal_barrier_myeloid": 14.6
+    },
+    "CD276": {
+      "lung_alveolar": 19.1,
+      "heart_cardiomyocyte": 43.6,
+      "liver_hepatocyte": 18.0,
+      "kidney_renal": 9.7,
+      "brain_cns": 11.6,
+      "mucosal_barrier_myeloid": 30.4
+    },
+    "CD47": {
+      "lung_alveolar": 294.8,
+      "heart_cardiomyocyte": 91.0,
+      "liver_hepatocyte": 42.6,
+      "kidney_renal": 17.6,
+      "brain_cns": 170.4,
+      "mucosal_barrier_myeloid": 122.8
+    },
+    "CD58": {
+      "lung_alveolar": 49.2,
+      "heart_cardiomyocyte": 117.7,
+      "liver_hepatocyte": 12.6,
+      "kidney_renal": 72.3,
+      "brain_cns": 10.8,
+      "mucosal_barrier_myeloid": 227.6
+    },
+    "CEACAM5": {
+      "lung_alveolar": 0.8,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.0,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 0.0
+    },
+    "CFLAR": {
+      "lung_alveolar": 330.4,
+      "heart_cardiomyocyte": 814.6,
+      "liver_hepatocyte": 124.9,
+      "kidney_renal": 374.8,
+      "brain_cns": 51.5,
+      "mucosal_barrier_myeloid": 400.0
+    },
+    "CLDN18": {
+      "lung_alveolar": 504.1,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.9,
+      "brain_cns": 0.8,
+      "mucosal_barrier_myeloid": 0.9
+    },
+    "DLL3": {
+      "lung_alveolar": 0.7,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.2,
+      "brain_cns": 1.1,
+      "mucosal_barrier_myeloid": 0.9
+    },
+    "EGFR": {
+      "lung_alveolar": 195.4,
+      "heart_cardiomyocyte": 2.4,
+      "liver_hepatocyte": 306.9,
+      "kidney_renal": 323.4,
+      "brain_cns": 316.2,
+      "mucosal_barrier_myeloid": 9.1
+    },
+    "EPHA2": {
+      "lung_alveolar": 89.3,
+      "heart_cardiomyocyte": 6.0,
+      "liver_hepatocyte": 35.8,
+      "kidney_renal": 10.0,
+      "brain_cns": 1.9,
+      "mucosal_barrier_myeloid": 5.5
+    },
+    "ERBB2": {
+      "lung_alveolar": 40.1,
+      "heart_cardiomyocyte": 49.2,
+      "liver_hepatocyte": 14.0,
+      "kidney_renal": 97.7,
+      "brain_cns": 21.0,
+      "mucosal_barrier_myeloid": 3.5
+    },
+    "FAS": {
+      "lung_alveolar": 25.7,
+      "heart_cardiomyocyte": 0.6,
+      "liver_hepatocyte": 31.7,
+      "kidney_renal": 9.7,
+      "brain_cns": 25.4,
+      "mucosal_barrier_myeloid": 16.3
+    },
+    "FOLR1": {
+      "lung_alveolar": 254.9,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 4.9,
+      "brain_cns": 1.0,
+      "mucosal_barrier_myeloid": 2.3
+    },
+    "GPC3": {
+      "lung_alveolar": 5.8,
+      "heart_cardiomyocyte": 0.5,
+      "liver_hepatocyte": 0.6,
+      "kidney_renal": 18.3,
+      "brain_cns": 1.5,
+      "mucosal_barrier_myeloid": 3.7
+    },
+    "GPNMB": {
+      "lung_alveolar": 3.5,
+      "heart_cardiomyocyte": 62.6,
+      "liver_hepatocyte": 4.1,
+      "kidney_renal": 2.5,
+      "brain_cns": 1.0,
+      "mucosal_barrier_myeloid": 411.5
+    },
+    "ICAM1": {
+      "lung_alveolar": 758.4,
+      "heart_cardiomyocyte": 0.4,
+      "liver_hepatocyte": 13.4,
+      "kidney_renal": 17.9,
+      "brain_cns": 0.7,
+      "mucosal_barrier_myeloid": 307.8
+    },
+    "IFNGR1": {
+      "lung_alveolar": 78.3,
+      "heart_cardiomyocyte": 142.7,
+      "liver_hepatocyte": 83.0,
+      "kidney_renal": 19.5,
+      "brain_cns": 26.3,
+      "mucosal_barrier_myeloid": 347.1
+    },
+    "IFNGR2": {
+      "lung_alveolar": 9.6,
+      "heart_cardiomyocyte": 12.1,
+      "liver_hepatocyte": 5.4,
+      "kidney_renal": 48.2,
+      "brain_cns": 30.8,
+      "mucosal_barrier_myeloid": 56.3
+    },
+    "JAK1": {
+      "lung_alveolar": 433.2,
+      "heart_cardiomyocyte": 432.3,
+      "liver_hepatocyte": 187.4,
+      "kidney_renal": 193.2,
+      "brain_cns": 358.0,
+      "mucosal_barrier_myeloid": 352.5
+    },
+    "JAK2": {
+      "lung_alveolar": 32.0,
+      "heart_cardiomyocyte": 214.3,
+      "liver_hepatocyte": 13.7,
+      "kidney_renal": 86.8,
+      "brain_cns": 55.9,
+      "mucosal_barrier_myeloid": 187.5
+    },
+    "MCL1": {
+      "lung_alveolar": 916.3,
+      "heart_cardiomyocyte": 95.4,
+      "liver_hepatocyte": 296.1,
+      "kidney_renal": 44.4,
+      "brain_cns": 29.8,
+      "mucosal_barrier_myeloid": 851.3
+    },
+    "MET": {
+      "lung_alveolar": 300.1,
+      "heart_cardiomyocyte": 53.7,
+      "liver_hepatocyte": 84.9,
+      "kidney_renal": 176.1,
+      "brain_cns": 0.8,
+      "mucosal_barrier_myeloid": 8.6
+    },
+    "MITF": {
+      "lung_alveolar": 61.6,
+      "heart_cardiomyocyte": 912.1,
+      "liver_hepatocyte": 11.4,
+      "kidney_renal": 219.1,
+      "brain_cns": 64.1,
+      "mucosal_barrier_myeloid": 265.5
+    },
+    "MMP14": {
+      "lung_alveolar": 5.2,
+      "heart_cardiomyocyte": 5.6,
+      "liver_hepatocyte": 2.7,
+      "kidney_renal": 10.7,
+      "brain_cns": 5.9,
+      "mucosal_barrier_myeloid": 45.5
+    },
+    "MMP2": {
+      "lung_alveolar": 0.4,
+      "heart_cardiomyocyte": 52.3,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.5,
+      "brain_cns": 0.1,
+      "mucosal_barrier_myeloid": 18.7
+    },
+    "MMP7": {
+      "lung_alveolar": 25.6,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 18.7,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 22.1
+    },
+    "MMP9": {
+      "lung_alveolar": 0.0,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.0,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 272.8
+    },
+    "MSLN": {
+      "lung_alveolar": 35.9,
+      "heart_cardiomyocyte": 0.1,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.3,
+      "brain_cns": 0.1,
+      "mucosal_barrier_myeloid": 1.7
+    },
+    "MUC16": {
+      "lung_alveolar": 0.3,
+      "heart_cardiomyocyte": 0.1,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.2,
+      "brain_cns": 0.2,
+      "mucosal_barrier_myeloid": 0.7
+    },
+    "NECTIN4": {
+      "lung_alveolar": 15.6,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 0.3,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 1.8
+    },
+    "PIK3CB": {
+      "lung_alveolar": 103.5,
+      "heart_cardiomyocyte": 107.8,
+      "liver_hepatocyte": 66.4,
+      "kidney_renal": 206.6,
+      "brain_cns": 77.7,
+      "mucosal_barrier_myeloid": 119.8
+    },
+    "PMAIP1": {
+      "lung_alveolar": 57.0,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.1,
+      "kidney_renal": 0.4,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 86.0
+    },
+    "PPARA": {
+      "lung_alveolar": 33.1,
+      "heart_cardiomyocyte": 147.7,
+      "liver_hepatocyte": 336.0,
+      "kidney_renal": 583.7,
+      "brain_cns": 95.4,
+      "mucosal_barrier_myeloid": 38.4
+    },
+    "PVR": {
+      "lung_alveolar": 16.5,
+      "heart_cardiomyocyte": 40.3,
+      "liver_hepatocyte": 6.8,
+      "kidney_renal": 9.8,
+      "brain_cns": 2.4,
+      "mucosal_barrier_myeloid": 5.0
+    },
+    "RAF1": {
+      "lung_alveolar": 97.9,
+      "heart_cardiomyocyte": 243.8,
+      "liver_hepatocyte": 74.9,
+      "kidney_renal": 88.4,
+      "brain_cns": 90.6,
+      "mucosal_barrier_myeloid": 106.6
+    },
+    "RET": {
+      "lung_alveolar": 0.0,
+      "heart_cardiomyocyte": 0.5,
+      "liver_hepatocyte": 1.0,
+      "kidney_renal": 0.0,
+      "brain_cns": 2.0,
+      "mucosal_barrier_myeloid": 0.8
+    },
+    "SERPINB9": {
+      "lung_alveolar": 3.8,
+      "heart_cardiomyocyte": 16.5,
+      "liver_hepatocyte": 11.8,
+      "kidney_renal": 3.2,
+      "brain_cns": 21.9,
+      "mucosal_barrier_myeloid": 363.0
+    },
+    "STAT1": {
+      "lung_alveolar": 112.4,
+      "heart_cardiomyocyte": 31.0,
+      "liver_hepatocyte": 76.9,
+      "kidney_renal": 38.9,
+      "brain_cns": 37.1,
+      "mucosal_barrier_myeloid": 170.9
+    },
+    "TACSTD2": {
+      "lung_alveolar": 167.1,
+      "heart_cardiomyocyte": 0.0,
+      "liver_hepatocyte": 0.2,
+      "kidney_renal": 12.6,
+      "brain_cns": 0.0,
+      "mucosal_barrier_myeloid": 33.8
+    },
+    "TFEB": {
+      "lung_alveolar": 20.4,
+      "heart_cardiomyocyte": 39.4,
+      "liver_hepatocyte": 7.8,
+      "kidney_renal": 21.4,
+      "brain_cns": 20.5,
+      "mucosal_barrier_myeloid": 40.1
+    },
+    "TFEC": {
+      "lung_alveolar": 0.3,
+      "heart_cardiomyocyte": 1.0,
+      "liver_hepatocyte": 0.0,
+      "kidney_renal": 85.8,
+      "brain_cns": 0.8,
+      "mucosal_barrier_myeloid": 219.4
+    },
+    "TGFB1": {
+      "lung_alveolar": 31.1,
+      "heart_cardiomyocyte": 6.4,
+      "liver_hepatocyte": 6.2,
+      "kidney_renal": 18.7,
+      "brain_cns": 19.7,
+      "mucosal_barrier_myeloid": 250.7
+    },
+    "TIMP1": {
+      "lung_alveolar": 49.8,
+      "heart_cardiomyocyte": 16.9,
+      "liver_hepatocyte": 94.1,
+      "kidney_renal": 5.3,
+      "brain_cns": 6.5,
+      "mucosal_barrier_myeloid": 460.5
+    },
+    "TIMP2": {
+      "lung_alveolar": 33.4,
+      "heart_cardiomyocyte": 20.0,
+      "liver_hepatocyte": 2.2,
+      "kidney_renal": 6.7,
+      "brain_cns": 22.1,
+      "mucosal_barrier_myeloid": 287.6
+    },
+    "TIMP3": {
+      "lung_alveolar": 24.5,
+      "heart_cardiomyocyte": 191.1,
+      "liver_hepatocyte": 140.0,
+      "kidney_renal": 62.7,
+      "brain_cns": 312.8,
+      "mucosal_barrier_myeloid": 41.0
+    },
+    "TNFRSF10A": {
+      "lung_alveolar": 28.9,
+      "heart_cardiomyocyte": 0.3,
+      "liver_hepatocyte": 6.8,
+      "kidney_renal": 21.9,
+      "brain_cns": 0.1,
+      "mucosal_barrier_myeloid": 12.7
+    },
+    "TNFRSF10B": {
+      "lung_alveolar": 220.7,
+      "heart_cardiomyocyte": 21.5,
+      "liver_hepatocyte": 51.4,
+      "kidney_renal": 83.8,
+      "brain_cns": 9.0,
+      "mucosal_barrier_myeloid": 127.4
+    },
+    "XIAP": {
+      "lung_alveolar": 104.6,
+      "heart_cardiomyocyte": 103.5,
+      "liver_hepatocyte": 114.7,
+      "kidney_renal": 132.0,
+      "brain_cns": 50.0,
+      "mucosal_barrier_myeloid": 77.8
+    }
+  },
+  "hpa_v24_podocytes_ncpm": {
+    "GPNMB": 28.8,
+    "MSLN": 10.0,
+    "ERBB2": 24.3,
+    "TACSTD2": 8.4,
+    "CD276": 13.7,
+    "FOLR1": 2.9,
+    "EGFR": 283.2,
+    "MET": 14.5
+  },
+  "hpa_ihc_assayed_status": {
+    "GPNMB": {
+      "ihc_assayed": false,
+      "ihc_reliability": "Not assayed in HPA v24",
+      "max_vital_basal_hazard": 2.072,
+      "highest_risk_vital_organ": "mucosal_barrier_myeloid"
+    },
+    "MSLN": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.8347,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "ERBB2": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.7966,
+      "highest_risk_vital_organ": "kidney_renal"
+    },
+    "TACSTD2": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 1.8091,
+      "highest_risk_vital_organ": "mucosal_barrier_myeloid"
+    },
+    "CD276": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.4885,
+      "highest_risk_vital_organ": "mucosal_barrier_myeloid"
+    },
+    "CLDN18": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 1.3969,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "DLL3": {
+      "ihc_assayed": false,
+      "ihc_reliability": "Not assayed in HPA v24",
+      "max_vital_basal_hazard": 0.1522,
+      "highest_risk_vital_organ": "brain_cns"
+    },
+    "GPC3": {
+      "ihc_assayed": false,
+      "ihc_reliability": "Not assayed in HPA v24",
+      "max_vital_basal_hazard": 0.9643,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "FOLR1": {
+      "ihc_assayed": false,
+      "ihc_reliability": "Not assayed in HPA v24",
+      "max_vital_basal_hazard": 1.4345,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "CEACAM5": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 1.0493,
+      "highest_risk_vital_organ": "mucosal_barrier_myeloid"
+    },
+    "EGFR": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.8759,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "MET": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Approved",
+      "max_vital_basal_hazard": 0.8912,
+      "highest_risk_vital_organ": "lung_alveolar"
+    },
+    "NECTIN4": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.8728,
+      "highest_risk_vital_organ": "mucosal_barrier_myeloid"
+    },
+    "MUC16": {
+      "ihc_assayed": true,
+      "ihc_reliability": "Enhanced",
+      "max_vital_basal_hazard": 0.3177,
+      "highest_risk_vital_organ": "lung_alveolar"
+    }
+  }
+}

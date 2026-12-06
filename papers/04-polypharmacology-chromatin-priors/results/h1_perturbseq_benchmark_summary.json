@@ -1,0 +1,438 @@
+{
+  "Norman_K562_CRISPRa": {
+    "n_single_gene_perturbations": 105,
+    "prompt_to_deg20_overlap": {
+      "any_deg20_in_orig_prompt_rate": 0.0952,
+      "any_deg20_in_phys_prompt_rate": 0.0476,
+      "total_deg20_hits_in_orig_prompt": 13,
+      "nonphysical_deg20_hits_in_orig_prompt": 8,
+      "frac_prompt_deg20_hits_nonphysical": 0.6154,
+      "mean_deg20_overlap_orig": 0.00619,
+      "mean_deg20_overlap_phys": 0.00333
+    },
+    "residual_pearson_cv": {
+      "estimator": "1-hop rank-weighted neighbor propagation w_i = 1/(1+rank_i) with shrinkage n/(n+2)",
+      "orig_kg_mean": 0.0883,
+      "orig_kg_ci95": [
+        0.0403,
+        0.1393
+      ],
+      "no_tm_kg_mean": 0.0938,
+      "no_tm_kg_ci95": [
+        0.041,
+        0.1493
+      ],
+      "phys_only_kg_mean": 0.0973,
+      "phys_only_kg_ci95": [
+        0.0469,
+        0.1465
+      ],
+      "wilcoxon_p_orig_vs_notm": 0.9053327102078165,
+      "wilcoxon_p_orig_vs_phys": 0.8288123742464508
+    },
+    "ridge_alpha10_cv": {
+      "estimator": "5-fold target-disjoint dual kernel ridge regression (alpha=10.0) over rank-weighted KG vectors",
+      "orig_kg_mean": 0.1399,
+      "orig_kg_ci95": [
+        0.0785,
+        0.2026
+      ],
+      "no_tm_kg_mean": 0.0875,
+      "no_tm_kg_ci95": [
+        0.027,
+        0.148
+      ],
+      "phys_only_kg_mean": 0.1091,
+      "phys_only_kg_ci95": [
+        0.049,
+        0.174
+      ],
+      "low_citation_q1": {
+        "n": 27,
+        "orig_kg_mean": 0.0586,
+        "orig_kg_ci95": [
+          -0.0181,
+          0.1318
+        ],
+        "no_tm_kg_mean": -0.021,
+        "no_tm_kg_ci95": [
+          -0.1019,
+          0.0568
+        ],
+        "phys_only_kg_mean": 0.0394,
+        "phys_only_kg_ci95": [
+          -0.0328,
+          0.1147
+        ]
+      },
+      "high_citation_q4": {
+        "n": 27,
+        "orig_kg_mean": 0.1366,
+        "orig_kg_ci95": [
+          0.008,
+          0.2606
+        ],
+        "no_tm_kg_mean": 0.0826,
+        "no_tm_kg_ci95": [
+          -0.038,
+          0.2165
+        ],
+        "phys_only_kg_mean": 0.1033,
+        "phys_only_kg_ci95": [
+          -0.0393,
+          0.2487
+        ]
+      },
+      "deciles_1_to_4": {
+        "n": 13,
+        "orig_kg_mean": -0.014,
+        "orig_kg_ci95": [
+          -0.0453,
+          0.0133
+        ],
+        "no_tm_kg_mean": -0.0388,
+        "no_tm_kg_ci95": [
+          -0.0853,
+          0.0
+        ],
+        "phys_only_kg_mean": 0.0407,
+        "phys_only_kg_ci95": [
+          0.0,
+          0.0982
+        ]
+      },
+      "deciles_9_to_10": {
+        "n": 49,
+        "orig_kg_mean": 0.1641,
+        "orig_kg_ci95": [
+          0.0624,
+          0.2512
+        ],
+        "no_tm_kg_mean": 0.1424,
+        "no_tm_kg_ci95": [
+          0.0429,
+          0.2364
+        ],
+        "phys_only_kg_mean": 0.1393,
+        "phys_only_kg_ci95": [
+          0.0251,
+          0.2414
+        ]
+      },
+      "mannwhitney_p_q4_gt_q1": 0.6928047300308244,
+      "mannwhitney_p_d9_10_gt_d1_4": 0.431167275290409
+    },
+    "citation_stratification": {
+      "q25_pubmed_cutoff": 70.0,
+      "q75_pubmed_cutoff": 456.0,
+      "low_citation_q1": {
+        "n": 27,
+        "orig_kg_mean": 0.0024,
+        "orig_kg_ci95": [
+          -0.0397,
+          0.0376
+        ],
+        "no_tm_kg_mean": -0.0154,
+        "no_tm_kg_ci95": [
+          -0.0474,
+          0.0087
+        ],
+        "phys_only_kg_mean": 0.0049,
+        "phys_only_kg_ci95": [
+          -0.0089,
+          0.0206
+        ]
+      },
+      "high_citation_q4": {
+        "n": 27,
+        "orig_kg_mean": 0.073,
+        "orig_kg_ci95": [
+          -0.0132,
+          0.177
+        ],
+        "no_tm_kg_mean": 0.0984,
+        "no_tm_kg_ci95": [
+          -0.0122,
+          0.2211
+        ],
+        "phys_only_kg_mean": 0.1271,
+        "phys_only_kg_ci95": [
+          0.0236,
+          0.2456
+        ]
+      },
+      "deciles_1_to_4": {
+        "n": 13,
+        "orig_kg_mean": -0.0118,
+        "orig_kg_ci95": [
+          -0.0982,
+          0.0605
+        ],
+        "no_tm_kg_mean": -0.0371,
+        "no_tm_kg_ci95": [
+          -0.0875,
+          0.0
+        ],
+        "phys_only_kg_mean": 0.0012,
+        "phys_only_kg_ci95": [
+          0.0,
+          0.0036
+        ]
+      },
+      "deciles_9_to_10": {
+        "n": 49,
+        "orig_kg_mean": 0.1233,
+        "orig_kg_ci95": [
+          0.0458,
+          0.2071
+        ],
+        "no_tm_kg_mean": 0.1299,
+        "no_tm_kg_ci95": [
+          0.0384,
+          0.222
+        ],
+        "phys_only_kg_mean": 0.1316,
+        "phys_only_kg_ci95": [
+          0.053,
+          0.219
+        ]
+      },
+      "fold_cliff_d9_10_vs_d1_4": null,
+      "fold_cliff_q4_vs_q1": 30.92,
+      "mannwhitney_p_q4_gt_q1": 0.5931824063538013,
+      "mannwhitney_p_d9_10_gt_d1_4": 0.28820453415719816,
+      "low_citation_q1_n": 27,
+      "low_citation_q1_res_pearson_orig": 0.0024,
+      "low_citation_q1_res_pearson_phys": 0.0049,
+      "high_citation_q4_n": 27,
+      "high_citation_q4_res_pearson_orig": 0.073,
+      "high_citation_q4_res_pearson_phys": 0.1271,
+      "deciles_1_to_4_n": 13,
+      "deciles_1_to_4_res_pearson_orig": -0.0118,
+      "deciles_9_to_10_n": 49,
+      "deciles_9_to_10_res_pearson_orig": 0.1233
+    },
+    "fdr_orig_vs_notm": 0.9053327102078165,
+    "fdr_orig_vs_phys": 0.9053327102078165,
+    "fdr_q4_gt_q1": 0.7909098751384017,
+    "fdr_d9_10_gt_d1_4": 0.46112725465151705
+  },
+  "Replogle_K562_CRISPRi": {
+    "n_single_gene_perturbations": 1092,
+    "prompt_to_deg20_overlap": {
+      "any_deg20_in_orig_prompt_rate": 0.1062,
+      "any_deg20_in_phys_prompt_rate": 0.1026,
+      "total_deg20_hits_in_orig_prompt": 156,
+      "nonphysical_deg20_hits_in_orig_prompt": 52,
+      "frac_prompt_deg20_hits_nonphysical": 0.3333,
+      "mean_deg20_overlap_orig": 0.00714,
+      "mean_deg20_overlap_phys": 0.00673
+    },
+    "residual_pearson_cv": {
+      "estimator": "1-hop rank-weighted neighbor propagation w_i = 1/(1+rank_i) with shrinkage n/(n+2)",
+      "orig_kg_mean": 0.4433,
+      "orig_kg_ci95": [
+        0.4252,
+        0.4614
+      ],
+      "no_tm_kg_mean": 0.4328,
+      "no_tm_kg_ci95": [
+        0.4143,
+        0.4509
+      ],
+      "phys_only_kg_mean": 0.4431,
+      "phys_only_kg_ci95": [
+        0.4236,
+        0.4618
+      ],
+      "wilcoxon_p_orig_vs_notm": 0.08505342951898967,
+      "wilcoxon_p_orig_vs_phys": 0.014417244622696989
+    },
+    "ridge_alpha10_cv": {
+      "estimator": "5-fold target-disjoint dual kernel ridge regression (alpha=10.0) over rank-weighted KG vectors",
+      "orig_kg_mean": 0.4815,
+      "orig_kg_ci95": [
+        0.4647,
+        0.4988
+      ],
+      "no_tm_kg_mean": 0.4674,
+      "no_tm_kg_ci95": [
+        0.4499,
+        0.4857
+      ],
+      "phys_only_kg_mean": 0.4618,
+      "phys_only_kg_ci95": [
+        0.4436,
+        0.4802
+      ],
+      "low_citation_q1": {
+        "n": 275,
+        "orig_kg_mean": 0.405,
+        "orig_kg_ci95": [
+          0.3678,
+          0.4466
+        ],
+        "no_tm_kg_mean": 0.3867,
+        "no_tm_kg_ci95": [
+          0.3504,
+          0.4291
+        ],
+        "phys_only_kg_mean": 0.3806,
+        "phys_only_kg_ci95": [
+          0.3442,
+          0.4217
+        ]
+      },
+      "high_citation_q4": {
+        "n": 274,
+        "orig_kg_mean": 0.5026,
+        "orig_kg_ci95": [
+          0.4633,
+          0.5401
+        ],
+        "no_tm_kg_mean": 0.4901,
+        "no_tm_kg_ci95": [
+          0.4506,
+          0.528
+        ],
+        "phys_only_kg_mean": 0.4893,
+        "phys_only_kg_ci95": [
+          0.447,
+          0.5322
+        ]
+      },
+      "deciles_1_to_4": {
+        "n": 59,
+        "orig_kg_mean": 0.1716,
+        "orig_kg_ci95": [
+          0.0991,
+          0.2427
+        ],
+        "no_tm_kg_mean": 0.1576,
+        "no_tm_kg_ci95": [
+          0.091,
+          0.2285
+        ],
+        "phys_only_kg_mean": 0.1624,
+        "phys_only_kg_ci95": [
+          0.0989,
+          0.2295
+        ]
+      },
+      "deciles_9_to_10": {
+        "n": 465,
+        "orig_kg_mean": 0.503,
+        "orig_kg_ci95": [
+          0.4751,
+          0.5303
+        ],
+        "no_tm_kg_mean": 0.4911,
+        "no_tm_kg_ci95": [
+          0.4637,
+          0.5197
+        ],
+        "phys_only_kg_mean": 0.4873,
+        "phys_only_kg_ci95": [
+          0.4562,
+          0.5177
+        ]
+      },
+      "mannwhitney_p_q4_gt_q1": 5.011908083881366e-05,
+      "mannwhitney_p_d9_10_gt_d1_4": 8.221500659657512e-13
+    },
+    "citation_stratification": {
+      "q25_pubmed_cutoff": 79.0,
+      "q75_pubmed_cutoff": 260.0,
+      "low_citation_q1": {
+        "n": 275,
+        "orig_kg_mean": 0.3695,
+        "orig_kg_ci95": [
+          0.3347,
+          0.4068
+        ],
+        "no_tm_kg_mean": 0.3543,
+        "no_tm_kg_ci95": [
+          0.3175,
+          0.3942
+        ],
+        "phys_only_kg_mean": 0.3627,
+        "phys_only_kg_ci95": [
+          0.3259,
+          0.4019
+        ]
+      },
+      "high_citation_q4": {
+        "n": 274,
+        "orig_kg_mean": 0.4529,
+        "orig_kg_ci95": [
+          0.4115,
+          0.4909
+        ],
+        "no_tm_kg_mean": 0.4455,
+        "no_tm_kg_ci95": [
+          0.4025,
+          0.485
+        ],
+        "phys_only_kg_mean": 0.4653,
+        "phys_only_kg_ci95": [
+          0.4203,
+          0.5093
+        ]
+      },
+      "deciles_1_to_4": {
+        "n": 59,
+        "orig_kg_mean": 0.1778,
+        "orig_kg_ci95": [
+          0.109,
+          0.247
+        ],
+        "no_tm_kg_mean": 0.1522,
+        "no_tm_kg_ci95": [
+          0.0886,
+          0.219
+        ],
+        "phys_only_kg_mean": 0.1628,
+        "phys_only_kg_ci95": [
+          0.0993,
+          0.2311
+        ]
+      },
+      "deciles_9_to_10": {
+        "n": 465,
+        "orig_kg_mean": 0.457,
+        "orig_kg_ci95": [
+          0.4274,
+          0.4865
+        ],
+        "no_tm_kg_mean": 0.4489,
+        "no_tm_kg_ci95": [
+          0.4191,
+          0.4784
+        ],
+        "phys_only_kg_mean": 0.4678,
+        "phys_only_kg_ci95": [
+          0.4354,
+          0.5013
+        ]
+      },
+      "fold_cliff_d9_10_vs_d1_4": 2.57,
+      "fold_cliff_q4_vs_q1": 1.23,
+      "mannwhitney_p_q4_gt_q1": 0.00024345444624300968,
+      "mannwhitney_p_d9_10_gt_d1_4": 3.2244618923729785e-10,
+      "low_citation_q1_n": 275,
+      "low_citation_q1_res_pearson_orig": 0.3695,
+      "low_citation_q1_res_pearson_phys": 0.3627,
+      "high_citation_q4_n": 274,
+      "high_citation_q4_res_pearson_orig": 0.4529,
+      "high_citation_q4_res_pearson_phys": 0.4653,
+      "deciles_1_to_4_n": 59,
+      "deciles_1_to_4_res_pearson_orig": 0.1778,
+      "deciles_9_to_10_n": 465,
+      "deciles_9_to_10_res_pearson_orig": 0.457
+    },
+    "fdr_orig_vs_notm": 0.17010685903797934,
+    "fdr_orig_vs_phys": 0.0384459856605253,
+    "fdr_q4_gt_q1": 0.0009738177849720387,
+    "fdr_d9_10_gt_d1_4": 2.579569513898383e-09
+  }
+}

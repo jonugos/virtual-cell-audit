@@ -1,0 +1,6 @@
+compound,concentration,primary_target,multi_targets_evaluated,n_up_emitted,n_down_emitted,gpnmb_lfc_single_cell0,residual_corr_1to1_target_kd,ci95_1to1_lo,ci95_1to1_hi,residual_corr_poly_multitarget_kd,ci95_poly_lo,ci95_poly_hi,delta_corr_poly_minus_1to1,ci95_delta_lo,ci95_delta_hi,top50_jaccard_primary_kd
+NVP-BHG712,2.5 uM,EPHA2,EPHA2;EPHB4;RAF1;SRC;ABL1,24,24,0.0004,0.2151,0.1077,0.3284,0.1996,0.1044,0.298,-0.0156,-0.0789,0.0508,0.1163
+Tesaglitazar,100 uM,PPARA,PPARA;PPARG,24,24,0.0004,0.1635,0.0629,0.2784,0.1476,0.0528,0.2568,-0.0159,-0.0753,0.0581,0.0795
+TGX-221,2 uM,PIK3CB,PIK3CB,24,24,0.0004,0.0389,-0.0,0.0972,0.0389,-0.0,0.0972,0.0,-0.0,0.0,0.0213
+Marimastat,20 uM,MMP2,MMP2;ADAM17;MMP14,24,24,0.0004,0.0711,0.0146,0.1459,0.1541,0.0778,0.2439,0.0831,0.0167,0.1544,0.0435
+DMH-1,10 uM,BMPR1B,BMPR1B;ACVR1;BMPR1A;ACVRL1,24,24,0.0004,-0.0068,-0.1298,0.11,0.1503,0.0668,0.2475,0.1571,0.0632,0.2586,0.0549

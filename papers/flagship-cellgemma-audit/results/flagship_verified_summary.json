@@ -1,0 +1,236 @@
+{
+  "matched30_combined_formulation_share_pct": {
+    "track": "P1",
+    "value": 79.39,
+    "unit": "%",
+    "source_file": "published_matched30_decomposition.csv"
+  },
+  "matched30_llm_kg_step_share_pct": {
+    "track": "P1",
+    "value": 20.61,
+    "unit": "%",
+    "source_file": "published_matched30_decomposition.csv"
+  },
+  "anova_within_split_objective_pct_ss": {
+    "track": "P1",
+    "value": 35.42,
+    "unit": "%",
+    "source_file": "factorial_anova_within_split_design_variance.csv"
+  },
+  "anova_within_split_architecture_pct_ss": {
+    "track": "P1",
+    "value": 6.45,
+    "unit": "%",
+    "source_file": "factorial_anova_within_split_design_variance.csv"
+  },
+  "qc_rhaister_filtered_inert_fp_deg": {
+    "track": "P1",
+    "value": 50.74,
+    "unit": "FP-DEGs",
+    "source_file": "table2_qc_survivorship_matrix.csv"
+  },
+  "qc_rhaister_unfiltered_inert_fp_deg": {
+    "track": "P1",
+    "value": 0.96,
+    "unit": "FP-DEGs",
+    "source_file": "table2_qc_survivorship_matrix.csv"
+  },
+  "k562_4bit_cg_official_prior_norm_rec": {
+    "track": "P1",
+    "value": 0.3868,
+    "unit": "NormRec",
+    "source_file": "cellgemma_4bit_head_to_head_summary.csv"
+  },
+  "k562_prior_only_official_norm_rec": {
+    "track": "P1",
+    "value": 0.4021,
+    "unit": "NormRec",
+    "source_file": "cellgemma_4bit_head_to_head_summary.csv"
+  },
+  "k562_4bit_cg_official_inert_fp": {
+    "track": "P1",
+    "value": 50.38,
+    "unit": "FP-DEGs",
+    "source_file": "cellgemma_4bit_head_to_head_summary.csv"
+  },
+  "k562_4bit_cg_unfiltered_inert_fp": {
+    "track": "P1",
+    "value": 30.62,
+    "unit": "FP-DEGs",
+    "source_file": "cellgemma_4bit_head_to_head_summary.csv"
+  },
+  "kg_has_textmining_pct": {
+    "track": "P4",
+    "value": 93.39,
+    "unit": "%",
+    "source_file": "h1_kg_audit_summary.json"
+  },
+  "kg_zero_physical_subnetwork_pct": {
+    "track": "P4",
+    "value": 49.0,
+    "unit": "%",
+    "source_file": "h1_kg_audit_summary.json"
+  },
+  "kg_rescued_by_textmining_pct": {
+    "track": "P4",
+    "value": 54.63,
+    "unit": "%",
+    "source_file": "h1_kg_audit_summary.json"
+  },
+  "kg_pure_textmining_only_pct": {
+    "track": "P4",
+    "value": 11.08,
+    "unit": "%",
+    "source_file": "h1_kg_audit_summary.json"
+  },
+  "k562_dark_genome_cliff_fold": {
+    "track": "P4",
+    "value": 2.57,
+    "unit": "fold",
+    "source_file": "h1_perturbseq_benchmark_summary.json"
+  },
+  "exp5a_hub_d9_10_orig_kg_r": {
+    "track": "P4",
+    "value": 0.2179,
+    "unit": "Pearson",
+    "source_file": "exp5_live_cellgemma_summary.json"
+  },
+  "exp5a_understudied_d1_4_orig_kg_r": {
+    "track": "P4",
+    "value": 0.1406,
+    "unit": "Pearson",
+    "source_file": "exp5_live_cellgemma_summary.json"
+  },
+  "polypharm_24drugs_mean_targets_0p05uM": {
+    "track": "P4",
+    "value": 9.58,
+    "unit": "targets",
+    "source_file": "h2_polypharmacology_summary.json"
+  },
+  "polypharm_24drugs_mean_targets_10uM": {
+    "track": "P4",
+    "value": 55.67,
+    "unit": "targets",
+    "source_file": "h2_polypharmacology_summary.json"
+  },
+  "chromatin_open_vs_closed_fold": {
+    "track": "P4",
+    "value": 6.99,
+    "unit": "fold",
+    "source_file": "h3_chromatin_gate_summary.json"
+  },
+  "chromatin_polychrom_fp_reduction_matched_pct": {
+    "track": "P4",
+    "value": 88.48,
+    "unit": "%",
+    "source_file": "h3_chromatin_gate_summary.json"
+  },
+  "chromatin_alphagenome_dnase_roc_auc": {
+    "track": "P4",
+    "value": 0.8992,
+    "unit": "AUC",
+    "source_file": "h3_chromatin_gate_summary.json"
+  },
+  "exp5c_live_closed_calls_stage1_and_stage2": {
+    "track": "P4",
+    "value": 0,
+    "unit": "calls",
+    "source_file": "exp5_live_cellgemma_summary.json"
+  },
+  "census_tier_a_eur_discrete_pct": {
+    "track": "P5",
+    "value": 81.97,
+    "unit": "%",
+    "source_file": "cell_line_census_summary.json"
+  },
+  "census_tier_b_tahoe_eur_discrete_pct": {
+    "track": "P5",
+    "value": 86.12,
+    "unit": "%",
+    "source_file": "cell_line_census_summary.json"
+  },
+  "randolph_parseprior_eur_calib_slope": {
+    "track": "P5",
+    "value": 6.194,
+    "unit": "slope",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "randolph_equicalib_k8_afr_rmse": {
+    "track": "P5",
+    "value": 0.3423,
+    "unit": "RMSE",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class1_paired_controlcell_w1_deg20": {
+    "track": "P5",
+    "value": 16.941,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class1_paired_prior_w1_deg20": {
+    "track": "P5",
+    "value": 17.226,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class2_unpaired_controlcell_w1_deg20": {
+    "track": "P5",
+    "value": 14.493,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class2_unpaired_prior_w1_deg20": {
+    "track": "P5",
+    "value": 14.782,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class3_infusion_control_w1": {
+    "track": "P5",
+    "value": 33.707,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_class3_infusion_prior_w1": {
+    "track": "P5",
+    "value": 27.127,
+    "unit": "W1",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "tisch2_su010_bcc_to_scc_leak_r": {
+    "track": "P5",
+    "value": 0.0195,
+    "unit": "Pearson",
+    "source_file": "empirical_benchmark_summary.json"
+  },
+  "upenn_tpc1_pvr_tpm": {
+    "track": "P3",
+    "value": 116.8,
+    "unit": "TPM",
+    "source_file": "gse346114_hpa_verified_module.json"
+  },
+  "upenn_tpc1_bcl2l1_tpm": {
+    "track": "P3",
+    "value": 95.3,
+    "unit": "TPM",
+    "source_file": "gse346114_hpa_verified_module.json"
+  },
+  "upenn_tpc1_adam10_tpm": {
+    "track": "P3",
+    "value": 75.4,
+    "unit": "TPM",
+    "source_file": "gse346114_hpa_verified_module.json"
+  },
+  "upenn_tpc1_timp3_tpm": {
+    "track": "P3",
+    "value": 0.0,
+    "unit": "TPM",
+    "source_file": "gse346114_hpa_verified_module.json"
+  },
+  "hpa_gpnmb_max_vital_hazard": {
+    "track": "P3",
+    "value": 2.072,
+    "unit": "hazard",
+    "source_file": "gse346114_hpa_verified_module.json"
+  }
+}

@@ -1,0 +1,729 @@
+[
+  {
+    "cohort_id": "NSCLC_GSE176021_aPD1",
+    "gse": "GSE176021",
+    "split": "Train (Within-Study)",
+    "indication": "Non-small cell lung cancer",
+    "tissue_report": "Lung tissue",
+    "therapy": "Neoadjuvant nivolumab (anti-PD-1)",
+    "baseline_report": "Normal adjacent lung tissue",
+    "pmid": "34290408",
+    "country": "USA",
+    "institute": "Johns Hopkins University",
+    "city": "Baltimore",
+    "n_gsm": 110,
+    "char_keys": {
+      "patientid": 110,
+      "cell type": 110,
+      "response status": 110
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "LN",
+      "adjacent normal lung",
+      "blood",
+      "brain metastases",
+      "tumor"
+    ],
+    "sample_titles_preview": [
+      "MD01-024_tumor_1",
+      "MD01-010_normal_1",
+      "MD01-010_tumor_1",
+      "MD01-004_tumor_1",
+      "MD01-004_LN_1",
+      "MD01-004_LN_2",
+      "MD01-004_LN_3",
+      "MD043-011_mettumor_1"
+    ],
+    "overall_design": "We utilized peripheral blood and surgical resection specimens obtained from the first-in-human clinical trial of neoadjuvant anti-PD-1 (nivolumab) in resectable non-small cell lung cancer (NCT02259621). MANAFEST (Mutation Associated NeoAntigen Functional Expansion of Specific T cells) was used to detect in vivo antigen-experienced T cell responses and identifies the clonal identity of the T cell receptor (TCR) corresponding to these cells in 6 paitents. Each sample includes processed data for bo"
+  },
+  {
+    "cohort_id": "BCC_GSE123813_aPD1",
+    "gse": "GSE123813",
+    "split": "Train (Within-Study)",
+    "indication": "Basal cell carcinoma",
+    "tissue_report": "Skin tumor",
+    "therapy": "Anti-PD-1 checkpoint blockade",
+    "baseline_report": "Untreated / pre-treatment tumor",
+    "pmid": "31359002",
+    "country": "USA",
+    "institute": "Stanford University",
+    "city": "Stanford",
+    "n_gsm": 4,
+    "char_keys": {
+      "donor": 4,
+      "treatment": 4,
+      "cell type": 4
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Basal cell carcinoma tumor",
+      "Squamous cell carcinoma tumor"
+    ],
+    "sample_titles_preview": [
+      "su010_post_BCC_Tcell_RNA",
+      "su010_pre_BCC_Tcell_RNA",
+      "su010_post_BCC_Tcell_TCR",
+      "su010_pre_BCC_Tcell_TCR"
+    ],
+    "overall_design": "Dissociated tumor samples were sorted as either CD45+ CD3+ tumor-infiltrating T cells, other CD45+ CD3- tumor-infiltrating lymphocytes and CD45- CD3- tumor/stromal cells. Sorted cells were subjected to paired single cell RNA- and TCR-sequencing on the droplet based 10X Genomics platform."
+  },
+  {
+    "cohort_id": "CRC_GSE136394",
+    "gse": "GSE136394",
+    "split": "Train (Within-Study)",
+    "indication": "Colorectal cancer",
+    "tissue_report": "TIL / PBMC",
+    "therapy": "TIL adoptive cell therapy",
+    "baseline_report": "Untreated baseline",
+    "pmid": "31484655",
+    "country": "USA",
+    "institute": "NCI/NIH",
+    "city": "Bethesda",
+    "n_gsm": 32,
+    "char_keys": {
+      "cell type": 32,
+      "description": 32,
+      "tissue": 32
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Patient's PBL on day 12 after TIL treatment",
+      "Patient's PBL on day 40 after TIL treatment",
+      "Tumor infiltrating lymphocytes (TILs)"
+    ],
+    "sample_titles_preview": [
+      "TIL4095-1-rxn-1 GEX",
+      "TIL4095-2-rxn-2 GEX",
+      "TIL4095-3-rxn-3 GEX",
+      "TIL4095-4-rxn-4 GEX",
+      "TIL4007 GEX",
+      "TIL4069 GEX",
+      "TIL4071 GEX",
+      "TIL4081 GEX"
+    ],
+    "overall_design": "Single-cell TCR/transcriptome analysis on tumor infiltrating lymphocytes (TILs) and peripheral blood lymphocytes (PBL) was perform on a 10X Chromium instrument using single-cell VDJ kits"
+  },
+  {
+    "cohort_id": "MCC_GSE117988_aPD1aCTLA4",
+    "gse": "GSE117988",
+    "split": "Train (Within-Study)",
+    "indication": "Merkel cell carcinoma",
+    "tissue_report": "Skin tumor / PBMC",
+    "therapy": "Anti-PD-1 + anti-CTLA-4",
+    "baseline_report": "Pre-treatment baseline (Pre)",
+    "pmid": "30250229",
+    "country": "USA",
+    "institute": "Fred Hutchinson Cancer Research Center",
+    "city": "Seattle",
+    "n_gsm": 6,
+    "char_keys": {
+      "tissue": 6,
+      "time point": 6,
+      "chromium index": 6
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "PBMC",
+      "Tumor"
+    ],
+    "sample_titles_preview": [
+      "Tumor Disc Pre",
+      "Tumor Disc AR",
+      "PBMC Pre",
+      "PBMC Disc Early",
+      "PBMC Disc Resp",
+      "PBMC Disc AR"
+    ],
+    "overall_design": "Serial blood draws from four time points, serial tumor biopsies from two time points - single cell digests were viably preserved, comparisons were performed on a within tissue basis, discovery patient for associated manuscript"
+  },
+  {
+    "cohort_id": "SKCM_GSE115978_aPD1",
+    "gse": "GSE115978",
+    "split": "Train (Within-Study)",
+    "indication": "Cutaneous melanoma",
+    "tissue_report": "Skin / Lymph node",
+    "therapy": "Anti-PD-1 / anti-CTLA-4",
+    "baseline_report": "Untreated / pre-treatment biopsy",
+    "pmid": "30388455",
+    "country": "USA",
+    "institute": "Broad Institute",
+    "city": "Cambridge",
+    "n_gsm": 7186,
+    "char_keys": {
+      "tumor-of-origin": 7186,
+      "treatment-group": 7186,
+      "cohort": 7186,
+      "cell type": 7186
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "melanoma tumor"
+    ],
+    "sample_titles_preview": [
+      "cy78_CD45_neg_1_B04_S496_comb",
+      "cy79_p4_CD45_neg_PDL1_neg_E11_S1115_comb",
+      "CY88_5_B10_S694_comb",
+      "cy79_p1_CD45_neg_PDL1_pos_AS_C1_R1_F07_S67_comb",
+      "cy78_CD45_neg_3_H06_S762_comb",
+      "cy79_p1_CD45_neg_PDL1_pos_AS_C1_R1_G01_S73_comb",
+      "cy79_p1_CD45_neg_PDL1_neg_AS_C4_R1_D09_S141_comb",
+      "CY88_3_D02_S614_comb"
+    ],
+    "overall_design": "Individual cells were dissociated from fresh tumor resections, isolated immune and non-immune cells by FACS based on CD45 staining, and profiled with a modified full length SMART-Seq2 protocol.  ** Submitter declares that the raw reads will be made available through dbGaP. **"
+  },
+  {
+    "cohort_id": "SKCM_GSE159251",
+    "gse": "GSE159251",
+    "split": "Train (Within-Study)",
+    "indication": "Cutaneous melanoma",
+    "tissue_report": "Skin tumor / PBMC",
+    "therapy": "Anti-PD-1 + anti-CTLA-4 / PEG-IL-12",
+    "baseline_report": "Untreated baseline",
+    "pmid": "33651880",
+    "country": "USA",
+    "institute": "Harvard Medical School",
+    "city": "Boston",
+    "n_gsm": 15,
+    "char_keys": {
+      "site": 15,
+      "treatment status": 15,
+      "time point": 15
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "human melanoma"
+    ],
+    "sample_titles_preview": [
+      "melanoma_K409_blood_VDJ",
+      "melanoma_K411_LN_met_VDJ",
+      "melanoma_K411_blood_VDJ",
+      "melanoma_K411_longitudinal_blood_GEX",
+      "melanoma_K411_longitudinal_blood_VDJ",
+      "melanoma_K468_subcu_met_GEX",
+      "melanoma_K468_subcu_met_VDJ",
+      "melanoma_K468_blood_GEX"
+    ],
+    "overall_design": "10X 5' single cell RNASeq and paired TCR sequencing was performed on human CD8+ T cells from advanced metastatic melanoma as well as paired peripheral blood. A paired blood and tumor sample was taken from four different patients prior to checkpoint immunotherapy (treatment naive). For two patients, we also obtained a follow up blood sample after initiating checkpoint therapy. Using the TCR sequence as a molecular barcode, we identified matching T cell receptor clones between the peripheral blood"
+  },
+  {
+    "cohort_id": "SKCM_GSE166181_aPD1",
+    "gse": "GSE166181",
+    "split": "Train (Within-Study)",
+    "indication": "Cutaneous melanoma",
+    "tissue_report": "PBMC",
+    "therapy": "Nivolumab / Pembrolizumab",
+    "baseline_report": "Pre-treatment blood draw (T0)",
+    "pmid": "33723257",
+    "country": "Italy",
+    "institute": "University of Modena and Reggio Emilia",
+    "city": "Modena",
+    "n_gsm": 183,
+    "char_keys": {
+      "time-point": 183,
+      "donor": 183,
+      "disease state": 183,
+      "tissue": 183,
+      "cell type": 183,
+      "treatment": 183
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Peripheral blood mononuclear cell"
+    ],
+    "sample_titles_preview": [
+      "MELA3_rep1 T0",
+      "MELA3_rep3 T0",
+      "MELA3_rep4 T0",
+      "MELA5_rep1 T0",
+      "MELA5_rep3 T0",
+      "MELA5_rep4 T0",
+      "MELA7_rep1 T0",
+      "MELA7_rep2 T0"
+    ],
+    "overall_design": "scRNA-Seq of peripheral CD8 T cells obtained from 20 melanoma patients (11 Responders and 9 Non-Responders) before (T0), after first (T1) and second (T2) cycle of ICI therapy. Almost all samples were sequenced in four replicates."
+  },
+  {
+    "cohort_id": "MM_GSE117156",
+    "gse": "GSE117156",
+    "split": "Train (Within-Study)",
+    "indication": "Multiple myeloma",
+    "tissue_report": "Bone marrow",
+    "therapy": "Bortezomib (proteasome inhibitor)",
+    "baseline_report": "Untreated baseline",
+    "pmid": "30523328",
+    "country": "Israel",
+    "institute": "Weizmann Institute of Science",
+    "city": "Rehovot",
+    "n_gsm": 135,
+    "char_keys": {
+      "organ": 135,
+      "selection marker": 135,
+      "treatment": 135,
+      "group": 135
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "MARSseq_AL01_BMPC#1",
+      "MARSseq_AL01_BMPC#2",
+      "MARSseq_AL01_BMPC#3",
+      "MARSseq_AL01_postRx_BMPC#1",
+      "MARSseq_AL01_postRx_BMPC#2",
+      "MARSseq_AL01_postRx_BMPC#3"
+    ],
+    "sample_titles_preview": [
+      "AB2136",
+      "AB2137",
+      "AB2138",
+      "AB2149",
+      "AB2150",
+      "AB2301",
+      "AB2302",
+      "AB2303"
+    ],
+    "overall_design": "The study includes 29 newly diagnosed patients with plasma cell neoplasms and 11 control donors, for which bone marrow plasma cells were single cell sorted by FACS, and their mRNA sequenced. For 11 patients, targeted genomic DNA panel analysis for myeloma was performed."
+  },
+  {
+    "cohort_id": "MM_GSE161801",
+    "gse": "GSE161801",
+    "split": "Train (Within-Study)",
+    "indication": "Multiple myeloma",
+    "tissue_report": "Bone marrow tumor",
+    "therapy": "Targeted anti-myeloma drug regimens",
+    "baseline_report": "Untreated baseline",
+    "pmid": "34845188",
+    "country": "Germany",
+    "institute": "German Cancer Research Center",
+    "city": "Heidelberg",
+    "n_gsm": 87,
+    "char_keys": {
+      "tumor stage": 87,
+      "tissue": 87,
+      "cell fraction": 87
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Bone marrow aspirate"
+    ],
+    "sample_titles_preview": [
+      "K43R-2FTMUU-T1",
+      "K43R-2FTMUU-N1",
+      "K43R-2FTMUU-T2",
+      "K43R-2FTMUU-N2",
+      "K43R-32ARQL-T2",
+      "K43R-32ARQL-N2",
+      "K43R-37A66E-T1",
+      "K43R-37A66E-N1"
+    ],
+    "overall_design": "Single cell RNA-seq of tumor cells and bone marrow microenvironment in  relapsed/refractory multiple myeloma, **The submitter declares that the raw data were deposited to EGA (EGAS00001004805) due to data protection regulations.**"
+  },
+  {
+    "cohort_id": "CLL_GSE111014",
+    "gse": "GSE111014",
+    "split": "Train (Within-Study)",
+    "indication": "Chronic lymphocytic leukemia",
+    "tissue_report": "PBMC",
+    "therapy": "Ibrutinib (BTK inhibitor)",
+    "baseline_report": "Untreated baseline (d0)",
+    "pmid": "31996669",
+    "country": "Austria",
+    "institute": "CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences",
+    "city": "Vienna",
+    "n_gsm": 12,
+    "char_keys": {
+      "donor_id": 12,
+      "donor_type": 12,
+      "treatment_timepoint_days": 12,
+      "cell type": 12,
+      "replicate": 12
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "PBMCs_CLL patient after 0 days of ibrutinib treatment",
+      "PBMCs_CLL patient after 120 days of ibrutinib treatment",
+      "PBMCs_CLL patient after 150 days of ibrutinib treatment",
+      "PBMCs_CLL patient after 280 days of ibrutinib treatment",
+      "PBMCs_CLL patient after 30 days of ibrutinib treatment"
+    ],
+    "sample_titles_preview": [
+      "scRNA-seq on PBMCs from patient CLL1 after 0 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL1 after 120 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL5 after 0 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL5 after 150 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL5 after 30 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL6 after 0 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL6 after 120 days of ibrutinib treatment",
+      "scRNA-seq on PBMCs from patient CLL6 after 280 days of ibrutinib treatment"
+    ],
+    "overall_design": "12 scRNA-seq samples of peripheral blood mononuclear cells from chronic lymphocytic leukemia patients"
+  },
+  {
+    "cohort_id": "CLL_GSE125881",
+    "gse": "GSE125881",
+    "split": "Train (Within-Study)",
+    "indication": "Chronic lymphocytic leukemia",
+    "tissue_report": "PBMC",
+    "therapy": "CD19-targeted CAR T cell therapy",
+    "baseline_report": "Infusion product (IP)",
+    "pmid": "31924795",
+    "country": "South Africa",
+    "institute": "cape town hvtn immunology laboratory",
+    "city": "Cape Town",
+    "n_gsm": 32,
+    "char_keys": {
+      "id in raw.expmatrix.csv": 32,
+      "patient id": 32,
+      "disease state": 32,
+      "time point": 32,
+      "time point - 2": 32
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "CLL-1_IP",
+      "CLL-1_d112",
+      "CLL-1_d21",
+      "CLL-1_d38",
+      "CLL-2_IP",
+      "CLL-2_d12"
+    ],
+    "sample_titles_preview": [
+      "CLL-1 - IP - GE",
+      "CLL-1 - d21 - GE",
+      "CLL-1 - d38 - GE",
+      "CLL-1 - d112 - GE",
+      "CLL-2 - IP - GE",
+      "CLL-2 - d12 - GE",
+      "CLL-2 - d29 - GE",
+      "CLL-2 - d83 - GE"
+    ],
+    "overall_design": "We performed scRNA-seq on CD8+ CAR-T cells isolated from the IP and blood at the early, late, and very late time points from four patients who received CD19-specific CAR-T cells for refractory B cell malignancies.  Single CD8+ CAR-T cells were sorted as CD8+/CD4-/EGFRt+ events and scRNA-seq was performed using the Chromium Single Cell 5\u2019 library and V(D)J enrichment kit (10x Genomics).  Libraries were sequenced on HiSeq2500."
+  },
+  {
+    "cohort_id": "ALL_GSE153697",
+    "gse": "GSE153697",
+    "split": "Test (Cross-Study)",
+    "indication": "Acute lymphoblastic leukemia",
+    "tissue_report": "Bone marrow",
+    "therapy": "CD19-targeted CAR T cell therapy",
+    "baseline_report": "Untreated baseline",
+    "pmid": "33558546",
+    "country": "France",
+    "institute": "CRCM",
+    "city": "Marseille",
+    "n_gsm": 2,
+    "char_keys": {
+      "cell type": 2,
+      "treatment": 2
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Bone marrow"
+    ],
+    "sample_titles_preview": [
+      "B-ALL tumoral clones, HTO_library",
+      "B-ALL tumoral clones, mRNA_library"
+    ],
+    "overall_design": "We used single-cell RNA sequencing (scRNAseq) approach to investigate leukemic cells of one B-ALL patient at two-time points; before (T1) and after (T2) anti-CD19 CAR-T cell therapy. At T2 leukemic cells were CD19 negative (CD19neg). Therefore, we asked whether these CD19neg B-ALL clones were present before CAR-T cell therapy. To address this issue, T1 and T2 samples were sorted according to forward scatter and side scatter, a cell viability marker, CD3 and CD19 surface expression. We obtained 4"
+  },
+  {
+    "cohort_id": "Glioma_GSE141383",
+    "gse": "GSE141383",
+    "split": "Test (Cross-Study)",
+    "indication": "Glioblastoma multiforme",
+    "tissue_report": "Brain tumor",
+    "therapy": "Radiotherapy + temozolomide (RT+TMZ)",
+    "baseline_report": "Untreated baseline",
+    "pmid": "34011400",
+    "country": "USA",
+    "institute": "Columbia University",
+    "city": "New York",
+    "n_gsm": 9,
+    "char_keys": {
+      "tissue": 9,
+      "sex": 9,
+      "idh1 status": 9,
+      "diagnosis": 9,
+      "primary/recurrent": 9
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": true,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "glioma surgical specimen"
+    ],
+    "sample_titles_preview": [
+      "PJ052",
+      "PJ053",
+      "PW016-703",
+      "PW017-703",
+      "PW032-706",
+      "PW032-710",
+      "PW035-710",
+      "PDC001"
+    ],
+    "overall_design": "Performed single cell RNA-seq on human glioma surgical specimens."
+  },
+  {
+    "cohort_id": "AML_GSE147989",
+    "gse": "GSE147989",
+    "split": "Test (Cross-Study)",
+    "indication": "Acute myeloid leukemia",
+    "tissue_report": "PBMC",
+    "therapy": "Cusatuzumab (anti-CD70 mAb)",
+    "baseline_report": "Screening baseline (SCRBL)",
+    "pmid": "32601337",
+    "country": "Switzerland",
+    "institute": "University of Bern",
+    "city": "Bern",
+    "n_gsm": 4,
+    "char_keys": {
+      "timepoint": 4,
+      "cell type": 4,
+      "disease state": 4
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "blood"
+    ],
+    "sample_titles_preview": [
+      "C10, day -14",
+      "C10, C1D1",
+      "C8, day -14",
+      "C8, C1D1"
+    ],
+    "overall_design": "Single cell sequencing profile of CD34+ stem/progenitor cells from two newly diagnosed AML patients (C8 and C10) at diagnosis (day -14) and after cusatuzumab monotherapy (C1D1)"
+  },
+  {
+    "cohort_id": "OV_GSE147082",
+    "gse": "GSE147082",
+    "split": "Test (Cross-Study)",
+    "indication": "Ovarian cystadenocarcinoma",
+    "tissue_report": "Pelvic metastasis",
+    "therapy": "Neoadjuvant platinum/taxane chemo",
+    "baseline_report": "Chemo-naive baseline",
+    "pmid": "34038734",
+    "country": "USA",
+    "institute": "University of Texas Southwestern medical center",
+    "city": "Dallas",
+    "n_gsm": 6,
+    "char_keys": {
+      "cell type": 6,
+      "site": 6,
+      "origin": 6,
+      "histologic type": 6,
+      "histological grade": 6,
+      "neoadjuvant therapy": 6,
+      "stage (pmn/figo)": 6,
+      "race": 6,
+      "age": 6
+    },
+    "has_ancestry_in_geo": true,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": true,
+    "sample_sources": [
+      "Ovarian cancer metastatic cells"
+    ],
+    "sample_titles_preview": [
+      "3232: Ovarian cancer metastatic cells",
+      "5150: Ovarian cancer metastatic cells",
+      "6885: Ovarian cancer metastatic cells",
+      "4806: Ovarian cancer metastatic cells",
+      "3401: Ovarian cancer metastatic cells",
+      "2834: Ovarian cancer metastatic cells"
+    ],
+    "overall_design": "scRNA-seq of ovarian cancer metastatic cells from six ovarian cancer patients"
+  },
+  {
+    "cohort_id": "SCC_GSE123813_aPD1",
+    "gse": "GSE123813",
+    "split": "Test (Cross-Study)",
+    "indication": "Squamous cell carcinoma",
+    "tissue_report": "Skin tumor",
+    "therapy": "Anti-PD-1 checkpoint blockade",
+    "baseline_report": "Untreated / pre-treatment tumor",
+    "pmid": "31359002",
+    "country": "USA",
+    "institute": "Stanford University",
+    "city": "Stanford",
+    "n_gsm": 8,
+    "char_keys": {
+      "donor": 8,
+      "treatment": 8,
+      "cell type": 8
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Squamous cell carcinoma tumor"
+    ],
+    "sample_titles_preview": [
+      "su010_post_SCC_CD39_Tcell_RNA",
+      "su010_post_SCC_Tcell_RNA",
+      "su010_pre_SCC_Tcell_rep1_RNA",
+      "su010_pre_SCC_Tcell_rep2_RNA",
+      "su010_post_SCC_CD39_Tcell_TCR",
+      "su010_post_SCC_Tcell_TCR",
+      "su010_pre_SCC_Tcell_rep1_TCR",
+      "su010_pre_SCC_Tcell_rep2_TCR"
+    ],
+    "overall_design": "Dissociated tumor samples were sorted as either CD45+ CD3+ tumor-infiltrating T cells, other CD45+ CD3- tumor-infiltrating lymphocytes and CD45- CD3- tumor/stromal cells. Sorted cells were subjected to paired single cell RNA- and TCR-sequencing on the droplet based 10X Genomics platform."
+  },
+  {
+    "cohort_id": "SKCM_GSE120575_aPD1aCTLA4",
+    "gse": "GSE120575",
+    "split": "Test (Cross-Study)",
+    "indication": "Cutaneous melanoma",
+    "tissue_report": "Metastatic tumor",
+    "therapy": "Anti-PD-1 + anti-CTLA-4",
+    "baseline_report": "Untreated / pre-treatment tumor",
+    "pmid": "30388456",
+    "country": "USA",
+    "institute": "Broad Institute of MIT and Harvard",
+    "city": "Cambridge",
+    "n_gsm": 48,
+    "char_keys": {
+      "patient id (pre=baseline; post=on treatment)": 48,
+      "response": 48,
+      "therapy": 48
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Melanoma single cell"
+    ],
+    "sample_titles_preview": [
+      "Pre_P1",
+      "Pre_P2",
+      "Pre_P3",
+      "Pre_P4",
+      "Pre_P6",
+      "Pre_P7",
+      "Pre_P8",
+      "Pre_P12"
+    ],
+    "overall_design": "Tumors were disaggregated, sorted into CD45+ single cells, and profiled by Smart-seq2 ----------------------------------------------------- Submitter states \"\"As this is human data, raw sequencing files are submitted via dbGap. dbGaP accession code: phs001680.v1.p1"
+  },
+  {
+    "cohort_id": "MM_GSE143317",
+    "gse": "GSE143317",
+    "split": "Test (Cross-Study)",
+    "indication": "Multiple myeloma",
+    "tissue_report": "Bone marrow",
+    "therapy": "CAR T cell therapy (relapsed patient)",
+    "baseline_report": "Untreated baseline",
+    "pmid": "33619368",
+    "country": "Germany",
+    "institute": "Helmholtz Institute for RNA-based Infection Research",
+    "city": "W\u00fcrzburg",
+    "n_gsm": 2,
+    "char_keys": {
+      "tissue": 2,
+      "disease state": 2,
+      "treatment": 2
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Bone marrow aspirate"
+    ],
+    "sample_titles_preview": [
+      "G2",
+      "D1_2"
+    ],
+    "overall_design": "Here, we uncovered a patient with RRMM and extramedullary disease (EMD) who underwent Idecabtagene vicleucel BCMA CAR-T therapy but aggressively relapsed 5 months after CAR T cell infusion due to the homozygous deletion of Chr 16p1313, including the BCMA locus and the subsequent lost of BCMA expression on the protein and mRNA levels. We could furthermore discover a group of RRMM patients (3 out of 32) that showed heterozygous deletion of BCMA before anti-BCMA therapy."
+  },
+  {
+    "cohort_id": "MM_GSE164551",
+    "gse": "GSE164551",
+    "split": "Test (Cross-Study)",
+    "indication": "Multiple myeloma",
+    "tissue_report": "Bone marrow",
+    "therapy": "BCMA-targeted CAR T cell therapy",
+    "baseline_report": "Pre-infusion baseline",
+    "pmid": "33558511",
+    "country": "USA",
+    "institute": "Dana Farber Cancer Institute",
+    "city": "Boston",
+    "n_gsm": 8,
+    "char_keys": {
+      "disease state": 8,
+      "tissue": 8
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "BM cells from a patient with MM"
+    ],
+    "sample_titles_preview": [
+      "Pre-infusion",
+      "2 weeks after first infusion",
+      "1 month after first infusion",
+      "3 months after first infusion",
+      "8 months after first infusion",
+      "Relapse after first infusion",
+      "2 weeks after second infusion",
+      "1 month after second infusion"
+    ],
+    "overall_design": "A single cell cell RNA sequencing has been done for 8 longititunal samples collected from the same patient. *** Submitter states that raw data will be submitted to dbGaP due to patient privacy concerns ***"
+  },
+  {
+    "cohort_id": "CLL_GSE152469",
+    "gse": "GSE152469",
+    "split": "Test (Cross-Study)",
+    "indication": "Chronic lymphocytic leukemia",
+    "tissue_report": "Peripheral blood",
+    "therapy": "Ibrutinib (BTK inhibitor)",
+    "baseline_report": "Untreated baseline (M0)",
+    "pmid": "33298182",
+    "country": "France",
+    "institute": "CRCT",
+    "city": "TOULOUSE",
+    "n_gsm": 3,
+    "char_keys": {
+      "time point": 3,
+      "agent": 2
+    },
+    "has_ancestry_in_geo": false,
+    "has_sex_in_geo": false,
+    "has_age_in_geo": false,
+    "sample_sources": [
+      "Peripheral Blood mononuclear cells"
+    ],
+    "sample_titles_preview": [
+      "CLL_CPT1_M0",
+      "CLL_CPT1_M3",
+      "CLL_CPT1_M27"
+    ],
+    "overall_design": "CITESeq profiling"
+  }
+]

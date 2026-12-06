@@ -1,0 +1,2479 @@
+{
+  "n_total_evaluated": 198,
+  "m_rollouts": 5,
+  "total_generations": 990,
+  "max_new_tokens": 128,
+  "panel_summary": {
+    "GSE96583_Female_IFNB1_All57": {
+      "n_conditions": 57,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.7366,
+        0.009,
+        0.7189,
+        0.7495
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7203,
+        0.0075,
+        0.7049,
+        0.7307
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9537,
+        0.0092,
+        0.9358,
+        0.9679
+      ],
+      "pearson_gw_MeanShift": [
+        0.5543,
+        0.0148,
+        0.5251,
+        0.5773
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5043,
+        0.0138,
+        0.4763,
+        0.5257
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.8091,
+        0.0228,
+        0.7633,
+        0.8434
+      ],
+      "deg20_r2_MeanShift": [
+        -2.069,
+        0.1604,
+        -2.3516,
+        -1.7679
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -1.9474,
+        0.1509,
+        -2.2117,
+        -1.6684
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.6037,
+        0.2824,
+        0.0302,
+        0.934
+      ],
+      "rmse_MeanShift": [
+        0.8082,
+        0.0199,
+        0.77,
+        0.84
+      ],
+      "rmse_CellGemma4bit": [
+        0.7979,
+        0.0192,
+        0.7608,
+        0.8287
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.2137,
+        0.0178,
+        0.1845,
+        0.2479
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0478,
+        0.0051,
+        0.0388,
+        0.0573
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0247,
+        0.0056,
+        0.0159,
+        0.036
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "GSE162632_EUR_All44": {
+      "n_conditions": 44,
+      "n_patients": 44,
+      "pearson_deg100_MeanShift": [
+        0.9325,
+        0.0126,
+        0.9072,
+        0.9536
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.5256,
+        0.0064,
+        0.513,
+        0.5384
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9358,
+        0.0121,
+        0.9117,
+        0.9561
+      ],
+      "pearson_gw_MeanShift": [
+        0.6615,
+        0.0245,
+        0.6137,
+        0.7048
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.2449,
+        0.009,
+        0.2276,
+        0.2607
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.6938,
+        0.0236,
+        0.6464,
+        0.7354
+      ],
+      "deg20_r2_MeanShift": [
+        0.7671,
+        0.0927,
+        0.5676,
+        0.912
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.5206,
+        0.142,
+        -2.8043,
+        -2.2444
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.7672,
+        0.0935,
+        0.5644,
+        0.9137
+      ],
+      "rmse_MeanShift": [
+        0.3856,
+        0.0365,
+        0.3169,
+        0.4614
+      ],
+      "rmse_CellGemma4bit": [
+        1.4784,
+        0.0523,
+        1.3722,
+        1.5755
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.3835,
+        0.0358,
+        0.3188,
+        0.4596
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0302,
+        0.0028,
+        0.0253,
+        0.0357
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0073,
+        0.0034,
+        0.0014,
+        0.0148
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "GSE162632_AFR_All45": {
+      "n_conditions": 45,
+      "n_patients": 45,
+      "pearson_deg100_MeanShift": [
+        0.9499,
+        0.0168,
+        0.9139,
+        0.9708
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.5011,
+        0.0108,
+        0.4787,
+        0.5201
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9508,
+        0.0168,
+        0.9147,
+        0.9716
+      ],
+      "pearson_gw_MeanShift": [
+        0.7149,
+        0.0182,
+        0.6753,
+        0.7453
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.2355,
+        0.0081,
+        0.2182,
+        0.25
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.7414,
+        0.017,
+        0.704,
+        0.7692
+      ],
+      "deg20_r2_MeanShift": [
+        0.8972,
+        0.0303,
+        0.829,
+        0.9369
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.8483,
+        0.1129,
+        -3.0629,
+        -2.6274
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9039,
+        0.0312,
+        0.8354,
+        0.9436
+      ],
+      "rmse_MeanShift": [
+        0.3512,
+        0.0509,
+        0.2832,
+        0.4671
+      ],
+      "rmse_CellGemma4bit": [
+        1.6133,
+        0.0276,
+        1.5549,
+        1.6655
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.3414,
+        0.0519,
+        0.2712,
+        0.4582
+      ],
+      "sign_err_CellGemma4bit": [
+        0.043,
+        0.0176,
+        0.024,
+        0.0794
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0186,
+        0.0181,
+        0.0003,
+        0.055
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "ClinPerturb_Clean_Paired_All29": {
+      "n_conditions": 29,
+      "n_patients": 18,
+      "pearson_deg100_MeanShift": [
+        0.0303,
+        0.0481,
+        -0.0578,
+        0.1211
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.1126,
+        0.0587,
+        -0.0014,
+        0.2251
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.2751,
+        0.0822,
+        0.1154,
+        0.4273
+      ],
+      "pearson_gw_MeanShift": [
+        0.0215,
+        0.0231,
+        -0.0203,
+        0.0648
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.0443,
+        0.0254,
+        -0.0012,
+        0.093
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.101,
+        0.0485,
+        0.0119,
+        0.1962
+      ],
+      "deg20_r2_MeanShift": [
+        -3.1317,
+        0.9888,
+        -5.4231,
+        -1.6299
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.9744,
+        0.9674,
+        -5.2106,
+        -1.5258
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -2.9569,
+        1.109,
+        -5.4897,
+        -1.3728
+      ],
+      "rmse_MeanShift": [
+        0.8104,
+        0.0676,
+        0.6788,
+        0.949
+      ],
+      "rmse_CellGemma4bit": [
+        0.7984,
+        0.0655,
+        0.6688,
+        0.9316
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.7836,
+        0.0677,
+        0.6514,
+        0.9234
+      ],
+      "sign_err_CellGemma4bit": [
+        0.4379,
+        0.0297,
+        0.3836,
+        0.5009
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.3998,
+        0.0461,
+        0.3187,
+        0.493
+      ],
+      "w1_ControlCell": [
+        15.8873,
+        1.2964,
+        13.3423,
+        18.297
+      ],
+      "w1_MeanShift": [
+        16.2408,
+        1.2802,
+        13.6631,
+        18.5981
+      ],
+      "w1_CellGemma4bit": [
+        15.9982,
+        1.2536,
+        13.4784,
+        18.3268
+      ],
+      "w1_CellGemma_EquiCalib": [
+        15.876,
+        1.2786,
+        13.3707,
+        18.3787
+      ]
+    },
+    "Clinical_Unpaired_Disjoint_All16": {
+      "n_conditions": 16,
+      "n_patients": 12,
+      "pearson_deg100_MeanShift": [
+        -0.0422,
+        0.074,
+        -0.1833,
+        0.1011
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.0192,
+        0.0892,
+        -0.1439,
+        0.2065
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        -0.1227,
+        0.1186,
+        -0.3438,
+        0.0963
+      ],
+      "pearson_gw_MeanShift": [
+        -0.0072,
+        0.0335,
+        -0.0672,
+        0.0629
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.0058,
+        0.0376,
+        -0.0574,
+        0.0847
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        -0.0565,
+        0.04,
+        -0.1287,
+        0.0175
+      ],
+      "deg20_r2_MeanShift": [
+        -2.5211,
+        0.5304,
+        -3.6526,
+        -1.6199
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.4834,
+        0.513,
+        -3.5957,
+        -1.6074
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -2.4242,
+        0.481,
+        -3.4732,
+        -1.6397
+      ],
+      "rmse_MeanShift": [
+        1.0193,
+        0.1439,
+        0.7528,
+        1.3237
+      ],
+      "rmse_CellGemma4bit": [
+        1.0124,
+        0.1414,
+        0.7491,
+        1.309
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        1.0164,
+        0.1353,
+        0.7696,
+        1.2972
+      ],
+      "sign_err_CellGemma4bit": [
+        0.5396,
+        0.0359,
+        0.4704,
+        0.605
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.5454,
+        0.0553,
+        0.4425,
+        0.6512
+      ],
+      "w1_ControlCell": [
+        17.994,
+        2.8595,
+        13.4576,
+        24.0882
+      ],
+      "w1_MeanShift": [
+        18.1887,
+        2.829,
+        13.6857,
+        24.2715
+      ],
+      "w1_CellGemma4bit": [
+        18.1124,
+        2.7896,
+        13.6366,
+        24.1298
+      ],
+      "w1_CellGemma_EquiCalib": [
+        18.3601,
+        2.5955,
+        14.0902,
+        23.8525
+      ]
+    },
+    "Clinical_Class_III_IP": {
+      "n_conditions": 6,
+      "n_patients": 4,
+      "pearson_deg100_MeanShift": [
+        0.8645,
+        0.0237,
+        0.8243,
+        0.9077
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.884,
+        0.0239,
+        0.8409,
+        0.917
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.884,
+        0.0239,
+        0.8409,
+        0.917
+      ],
+      "pearson_gw_MeanShift": [
+        0.6321,
+        0.0325,
+        0.5725,
+        0.6868
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.664,
+        0.018,
+        0.6358,
+        0.6928
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.664,
+        0.018,
+        0.6358,
+        0.6928
+      ],
+      "deg20_r2_MeanShift": [
+        -0.9547,
+        0.5597,
+        -1.9237,
+        0.0142
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -0.5888,
+        0.4936,
+        -1.4402,
+        0.2626
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -0.5888,
+        0.4936,
+        -1.4402,
+        0.2626
+      ],
+      "rmse_MeanShift": [
+        1.0156,
+        0.0617,
+        0.9171,
+        1.1104
+      ],
+      "rmse_CellGemma4bit": [
+        0.9302,
+        0.0643,
+        0.8235,
+        1.0368
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.9302,
+        0.0643,
+        0.8235,
+        1.0368
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0158,
+        0.0092,
+        0.0008,
+        0.0308
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0158,
+        0.0092,
+        0.0008,
+        0.0308
+      ],
+      "w1_ControlCell": [
+        35.1537,
+        0.7246,
+        33.9755,
+        36.2985
+      ],
+      "w1_MeanShift": [
+        28.291,
+        0.74,
+        27.0156,
+        29.5665
+      ],
+      "w1_CellGemma4bit": [
+        25.5148,
+        0.4809,
+        24.9787,
+        26.4671
+      ],
+      "w1_CellGemma_EquiCalib": [
+        25.5148,
+        0.4809,
+        24.9787,
+        26.4671
+      ]
+    }
+  },
+  "strata_summary": {
+    "Female_B_cells": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.7703,
+        0.0126,
+        0.7457,
+        0.7933
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7169,
+        0.0096,
+        0.6995,
+        0.734
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9572,
+        0.0109,
+        0.9392,
+        0.9753
+      ],
+      "pearson_gw_MeanShift": [
+        0.5758,
+        0.0182,
+        0.5451,
+        0.6066
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5094,
+        0.0155,
+        0.4826,
+        0.535
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.8243,
+        0.0268,
+        0.7787,
+        0.8689
+      ],
+      "deg20_r2_MeanShift": [
+        -1.3219,
+        0.0993,
+        -1.5054,
+        -1.1538
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -1.2827,
+        0.116,
+        -1.5008,
+        -1.0865
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9376,
+        0.0119,
+        0.9126,
+        0.9537
+      ],
+      "rmse_MeanShift": [
+        0.7546,
+        0.0166,
+        0.7242,
+        0.7844
+      ],
+      "rmse_CellGemma4bit": [
+        0.7529,
+        0.0166,
+        0.7229,
+        0.7821
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.194,
+        0.0212,
+        0.1581,
+        0.2293
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0412,
+        0.0055,
+        0.0312,
+        0.0512
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0175,
+        0.0041,
+        0.01,
+        0.0238
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_CD14+_Monocytes": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.5883,
+        0.0107,
+        0.5671,
+        0.6059
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.6483,
+        0.0209,
+        0.6064,
+        0.683
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9866,
+        0.0018,
+        0.9834,
+        0.9896
+      ],
+      "pearson_gw_MeanShift": [
+        0.5786,
+        0.0042,
+        0.5702,
+        0.5857
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5626,
+        0.0116,
+        0.5406,
+        0.5813
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.9645,
+        0.0028,
+        0.9593,
+        0.9697
+      ],
+      "deg20_r2_MeanShift": [
+        -4.1563,
+        0.2022,
+        -4.4733,
+        -3.7695
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -3.8996,
+        0.2048,
+        -4.232,
+        -3.5003
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9463,
+        0.0168,
+        0.911,
+        0.9698
+      ],
+      "rmse_MeanShift": [
+        1.1807,
+        0.0296,
+        1.1283,
+        1.2302
+      ],
+      "rmse_CellGemma4bit": [
+        1.1566,
+        0.0284,
+        1.1068,
+        1.2028
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.185,
+        0.0145,
+        0.1616,
+        0.2133
+      ],
+      "sign_err_CellGemma4bit": [
+        0.03,
+        0.0053,
+        0.0212,
+        0.04
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_CD4_T_cells": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.8461,
+        0.0047,
+        0.837,
+        0.8549
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7943,
+        0.0072,
+        0.7805,
+        0.8063
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9797,
+        0.0032,
+        0.9731,
+        0.9844
+      ],
+      "pearson_gw_MeanShift": [
+        0.6485,
+        0.0136,
+        0.621,
+        0.6711
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5511,
+        0.0132,
+        0.5243,
+        0.5706
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.8927,
+        0.0173,
+        0.8615,
+        0.9232
+      ],
+      "deg20_r2_MeanShift": [
+        -0.9837,
+        0.107,
+        -1.1917,
+        -0.8017
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -0.9944,
+        0.1067,
+        -1.1988,
+        -0.8069
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9547,
+        0.0025,
+        0.9501,
+        0.9593
+      ],
+      "rmse_MeanShift": [
+        0.5669,
+        0.0088,
+        0.5513,
+        0.5843
+      ],
+      "rmse_CellGemma4bit": [
+        0.5732,
+        0.0089,
+        0.5571,
+        0.5904
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.1158,
+        0.0082,
+        0.1032,
+        0.1334
+      ],
+      "sign_err_CellGemma4bit": [
+        0.035,
+        0.0027,
+        0.03,
+        0.0388
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0013,
+        0.0013,
+        0.0,
+        0.0037
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_CD8_T_cells": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.8328,
+        0.0089,
+        0.8181,
+        0.8495
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7893,
+        0.0096,
+        0.7725,
+        0.8071
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9427,
+        0.0093,
+        0.9243,
+        0.96
+      ],
+      "pearson_gw_MeanShift": [
+        0.4928,
+        0.0394,
+        0.4201,
+        0.5655
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.438,
+        0.0342,
+        0.376,
+        0.5002
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.6634,
+        0.0465,
+        0.5731,
+        0.7476
+      ],
+      "deg20_r2_MeanShift": [
+        -0.6093,
+        0.1021,
+        -0.809,
+        -0.4211
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -0.575,
+        0.1011,
+        -0.768,
+        -0.3842
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9363,
+        0.0119,
+        0.9149,
+        0.9567
+      ],
+      "rmse_MeanShift": [
+        0.5991,
+        0.0164,
+        0.5771,
+        0.6352
+      ],
+      "rmse_CellGemma4bit": [
+        0.596,
+        0.0154,
+        0.5753,
+        0.6288
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.2106,
+        0.022,
+        0.1687,
+        0.2526
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0813,
+        0.0186,
+        0.05,
+        0.1212
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.065,
+        0.0191,
+        0.0312,
+        0.105
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_Dendritic_cells": {
+      "n_conditions": 6,
+      "n_patients": 6,
+      "pearson_deg100_MeanShift": [
+        0.7084,
+        0.0089,
+        0.6904,
+        0.7247
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7004,
+        0.0185,
+        0.6693,
+        0.7366
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.963,
+        0.0032,
+        0.9577,
+        0.9692
+      ],
+      "pearson_gw_MeanShift": [
+        0.5636,
+        0.011,
+        0.5421,
+        0.5819
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5418,
+        0.0157,
+        0.5111,
+        0.5667
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.8479,
+        0.0143,
+        0.824,
+        0.873
+      ],
+      "deg20_r2_MeanShift": [
+        -2.6751,
+        0.1653,
+        -2.9304,
+        -2.3615
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.4325,
+        0.1222,
+        -2.5858,
+        -2.1883
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9591,
+        0.0081,
+        0.943,
+        0.9714
+      ],
+      "rmse_MeanShift": [
+        0.9913,
+        0.0071,
+        0.9791,
+        1.0034
+      ],
+      "rmse_CellGemma4bit": [
+        0.966,
+        0.009,
+        0.9507,
+        0.9828
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.2308,
+        0.0105,
+        0.2105,
+        0.2466
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0433,
+        0.0033,
+        0.0367,
+        0.0483
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0183,
+        0.004,
+        0.0117,
+        0.025
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_FCGR3A+_Monocytes": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.6184,
+        0.0133,
+        0.5941,
+        0.6416
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.651,
+        0.0109,
+        0.6314,
+        0.6696
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9751,
+        0.003,
+        0.9694,
+        0.9802
+      ],
+      "pearson_gw_MeanShift": [
+        0.5584,
+        0.0106,
+        0.5391,
+        0.577
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.5245,
+        0.0137,
+        0.5003,
+        0.5486
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.8957,
+        0.0143,
+        0.8682,
+        0.9213
+      ],
+      "deg20_r2_MeanShift": [
+        -3.8637,
+        0.3269,
+        -4.3616,
+        -3.2107
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -3.6227,
+        0.298,
+        -4.108,
+        -3.054
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.8969,
+        0.0223,
+        0.8547,
+        0.9328
+      ],
+      "rmse_MeanShift": [
+        0.9975,
+        0.028,
+        0.9401,
+        1.0381
+      ],
+      "rmse_CellGemma4bit": [
+        0.9782,
+        0.0256,
+        0.926,
+        1.0155
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.202,
+        0.0155,
+        0.1759,
+        0.2297
+      ],
+      "sign_err_CellGemma4bit": [
+        0.025,
+        0.0033,
+        0.02,
+        0.0312
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.005,
+        0.0027,
+        0.0,
+        0.01
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_Megakaryocytes": {
+      "n_conditions": 3,
+      "n_patients": 3,
+      "pearson_deg100_MeanShift": [
+        0.6106,
+        0.0847,
+        0.5131,
+        0.7496
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.6151,
+        0.0813,
+        0.5241,
+        0.7317
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.747,
+        0.0694,
+        0.6721,
+        0.8349
+      ],
+      "pearson_gw_MeanShift": [
+        0.3714,
+        0.0533,
+        0.3099,
+        0.4671
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.3564,
+        0.0546,
+        0.2962,
+        0.463
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.4206,
+        0.0356,
+        0.383,
+        0.463
+      ],
+      "deg20_r2_MeanShift": [
+        -2.1913,
+        1.5633,
+        -5.0707,
+        -0.3998
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.0041,
+        1.4445,
+        -4.6611,
+        -0.3482
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -5.3095,
+        4.8818,
+        -10.5176,
+        0.6351
+      ],
+      "rmse_MeanShift": [
+        0.6542,
+        0.227,
+        0.3926,
+        1.032
+      ],
+      "rmse_CellGemma4bit": [
+        0.6409,
+        0.2195,
+        0.3882,
+        1.0032
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.6277,
+        0.1387,
+        0.3533,
+        0.7768
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0867,
+        0.0291,
+        0.04,
+        0.12
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0933,
+        0.0285,
+        0.06,
+        0.1233
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Female_NK_cells": {
+      "n_conditions": 8,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        0.8317,
+        0.0086,
+        0.8152,
+        0.8477
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.7762,
+        0.0077,
+        0.7623,
+        0.7902
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9511,
+        0.0081,
+        0.9363,
+        0.9658
+      ],
+      "pearson_gw_MeanShift": [
+        0.5405,
+        0.0242,
+        0.4914,
+        0.5762
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.474,
+        0.0227,
+        0.4272,
+        0.5083
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.7394,
+        0.0321,
+        0.6735,
+        0.7895
+      ],
+      "deg20_r2_MeanShift": [
+        -1.1111,
+        0.1667,
+        -1.4542,
+        -0.8283
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -1.0567,
+        0.1667,
+        -1.4018,
+        -0.7867
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.8958,
+        0.0356,
+        0.8244,
+        0.9444
+      ],
+      "rmse_MeanShift": [
+        0.6784,
+        0.0202,
+        0.6412,
+        0.7131
+      ],
+      "rmse_CellGemma4bit": [
+        0.6706,
+        0.0184,
+        0.6372,
+        0.704
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.2085,
+        0.0171,
+        0.1785,
+        0.2385
+      ],
+      "sign_err_CellGemma4bit": [
+        0.06,
+        0.0096,
+        0.0425,
+        0.0762
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.035,
+        0.0089,
+        0.0188,
+        0.0513
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "InfusionProduct_Artifact_Class_III": {
+      "n_conditions": 6,
+      "n_patients": 4,
+      "pearson_deg100_MeanShift": [
+        0.8645,
+        0.0237,
+        0.8243,
+        0.9
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.884,
+        0.0239,
+        0.8409,
+        0.917
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.884,
+        0.0239,
+        0.8409,
+        0.917
+      ],
+      "pearson_gw_MeanShift": [
+        0.6321,
+        0.0325,
+        0.5725,
+        0.6868
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.664,
+        0.018,
+        0.6358,
+        0.6922
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.664,
+        0.018,
+        0.6358,
+        0.6922
+      ],
+      "deg20_r2_MeanShift": [
+        -0.9547,
+        0.5597,
+        -1.9237,
+        0.0142
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -0.5888,
+        0.4936,
+        -1.4402,
+        0.2626
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -0.5888,
+        0.4936,
+        -1.4402,
+        0.2626
+      ],
+      "rmse_MeanShift": [
+        1.0156,
+        0.0617,
+        0.9171,
+        1.1104
+      ],
+      "rmse_CellGemma4bit": [
+        0.9302,
+        0.0643,
+        0.8235,
+        1.0368
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.9302,
+        0.0643,
+        0.8235,
+        1.0368
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0158,
+        0.0092,
+        0.0017,
+        0.0308
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0158,
+        0.0092,
+        0.0017,
+        0.0308
+      ],
+      "w1_ControlCell": [
+        35.1537,
+        0.7246,
+        33.9755,
+        36.2487
+      ],
+      "w1_MeanShift": [
+        28.291,
+        0.74,
+        27.0134,
+        29.5665
+      ],
+      "w1_CellGemma4bit": [
+        25.5148,
+        0.4809,
+        24.9782,
+        26.4671
+      ],
+      "w1_CellGemma_EquiCalib": [
+        25.5148,
+        0.4809,
+        24.9782,
+        26.4671
+      ]
+    },
+    "Leaked_Patient_su010": {
+      "n_conditions": 1,
+      "n_patients": 1,
+      "pearson_deg100_MeanShift": [
+        0.1316,
+        0.0,
+        0.1316,
+        0.1316
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.2364,
+        0.0,
+        0.2364,
+        0.2364
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        -0.5679,
+        0.0,
+        -0.5679,
+        -0.5679
+      ],
+      "pearson_gw_MeanShift": [
+        -0.0028,
+        0.0,
+        -0.0028,
+        -0.0028
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.0461,
+        0.0,
+        0.0461,
+        0.0461
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        -0.2826,
+        0.0,
+        -0.2826,
+        -0.2826
+      ],
+      "deg20_r2_MeanShift": [
+        0.3782,
+        0.0,
+        0.3782,
+        0.3782
+      ],
+      "deg20_r2_CellGemma4bit": [
+        0.4024,
+        0.0,
+        0.4024,
+        0.4024
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.0632,
+        0.0,
+        0.0632,
+        0.0632
+      ],
+      "rmse_MeanShift": [
+        0.6706,
+        0.0,
+        0.6706,
+        0.6706
+      ],
+      "rmse_CellGemma4bit": [
+        0.6529,
+        0.0,
+        0.6529,
+        0.6529
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.7375,
+        0.0,
+        0.7375,
+        0.7375
+      ],
+      "sign_err_CellGemma4bit": [
+        0.43,
+        0.0,
+        0.43,
+        0.43
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.73,
+        0.0,
+        0.73,
+        0.73
+      ],
+      "w1_ControlCell": [
+        18.988,
+        0.0,
+        18.988,
+        18.988
+      ],
+      "w1_MeanShift": [
+        18.9345,
+        0.0,
+        18.9345,
+        18.9345
+      ],
+      "w1_CellGemma4bit": [
+        18.683,
+        0.0,
+        18.683,
+        18.683
+      ],
+      "w1_CellGemma_EquiCalib": [
+        19.9736,
+        0.0,
+        19.9736,
+        19.9736
+      ]
+    },
+    "PBMC_AFR": {
+      "n_conditions": 45,
+      "n_patients": 45,
+      "pearson_deg100_MeanShift": [
+        0.9499,
+        0.0168,
+        0.9136,
+        0.971
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.5011,
+        0.0108,
+        0.478,
+        0.5204
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9508,
+        0.0168,
+        0.9145,
+        0.9714
+      ],
+      "pearson_gw_MeanShift": [
+        0.7149,
+        0.0182,
+        0.6774,
+        0.746
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.2355,
+        0.0081,
+        0.2182,
+        0.2491
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.7414,
+        0.017,
+        0.7053,
+        0.7705
+      ],
+      "deg20_r2_MeanShift": [
+        0.8972,
+        0.0303,
+        0.8316,
+        0.9366
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.8483,
+        0.1129,
+        -3.0628,
+        -2.6149
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.9039,
+        0.0312,
+        0.8385,
+        0.9437
+      ],
+      "rmse_MeanShift": [
+        0.3512,
+        0.0509,
+        0.281,
+        0.4635
+      ],
+      "rmse_CellGemma4bit": [
+        1.6133,
+        0.0276,
+        1.5561,
+        1.6669
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.3414,
+        0.0519,
+        0.2707,
+        0.4544
+      ],
+      "sign_err_CellGemma4bit": [
+        0.043,
+        0.0176,
+        0.024,
+        0.0796
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0186,
+        0.0181,
+        0.0003,
+        0.0551
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "PBMC_EUR": {
+      "n_conditions": 44,
+      "n_patients": 44,
+      "pearson_deg100_MeanShift": [
+        0.9325,
+        0.0126,
+        0.9082,
+        0.9553
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.5256,
+        0.0064,
+        0.5132,
+        0.5381
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.9358,
+        0.0121,
+        0.9126,
+        0.9572
+      ],
+      "pearson_gw_MeanShift": [
+        0.6615,
+        0.0245,
+        0.6127,
+        0.7057
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.2449,
+        0.009,
+        0.2276,
+        0.2612
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.6938,
+        0.0236,
+        0.6464,
+        0.7355
+      ],
+      "deg20_r2_MeanShift": [
+        0.7671,
+        0.0927,
+        0.577,
+        0.9121
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.5206,
+        0.142,
+        -2.7809,
+        -2.2535
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        0.7672,
+        0.0935,
+        0.5784,
+        0.9134
+      ],
+      "rmse_MeanShift": [
+        0.3856,
+        0.0365,
+        0.3213,
+        0.4552
+      ],
+      "rmse_CellGemma4bit": [
+        1.4784,
+        0.0523,
+        1.3757,
+        1.5732
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.3835,
+        0.0358,
+        0.3189,
+        0.4515
+      ],
+      "sign_err_CellGemma4bit": [
+        0.0302,
+        0.0028,
+        0.0255,
+        0.0362
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.0073,
+        0.0034,
+        0.0015,
+        0.0139
+      ],
+      "w1_ControlCell": null,
+      "w1_MeanShift": null,
+      "w1_CellGemma4bit": null,
+      "w1_CellGemma_EquiCalib": null
+    },
+    "Paired_Longitudinal_Class_I_CLL": {
+      "n_conditions": 8,
+      "n_patients": 4,
+      "pearson_deg100_MeanShift": [
+        0.1713,
+        0.0198,
+        0.1361,
+        0.2044
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.3698,
+        0.0275,
+        0.3224,
+        0.4171
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.4446,
+        0.1956,
+        0.1234,
+        0.7657
+      ],
+      "pearson_gw_MeanShift": [
+        0.1422,
+        0.0281,
+        0.1086,
+        0.1964
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.1976,
+        0.0192,
+        0.1705,
+        0.2326
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.2015,
+        0.1708,
+        -0.0798,
+        0.4829
+      ],
+      "deg20_r2_MeanShift": [
+        -2.5477,
+        1.0812,
+        -4.4022,
+        -0.6931
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -2.3344,
+        1.0087,
+        -4.0463,
+        -0.6224
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -2.2451,
+        1.1941,
+        -4.2729,
+        -0.2173
+      ],
+      "rmse_MeanShift": [
+        1.2073,
+        0.056,
+        1.1209,
+        1.2995
+      ],
+      "rmse_CellGemma4bit": [
+        1.1758,
+        0.0541,
+        1.0979,
+        1.2728
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        1.1499,
+        0.1047,
+        0.9702,
+        1.3296
+      ],
+      "sign_err_CellGemma4bit": [
+        0.3292,
+        0.0244,
+        0.2975,
+        0.3767
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.3079,
+        0.101,
+        0.1525,
+        0.475
+      ],
+      "w1_ControlCell": [
+        20.6154,
+        1.9082,
+        17.6859,
+        24.1686
+      ],
+      "w1_MeanShift": [
+        21.1455,
+        1.7555,
+        18.5664,
+        24.5864
+      ],
+      "w1_CellGemma4bit": [
+        20.781,
+        1.7801,
+        18.1907,
+        24.3748
+      ],
+      "w1_CellGemma_EquiCalib": [
+        20.9145,
+        1.5989,
+        19.1402,
+        24.0736
+      ]
+    },
+    "Paired_Longitudinal_Class_I_SCC": {
+      "n_conditions": 3,
+      "n_patients": 3,
+      "pearson_deg100_MeanShift": [
+        -0.0593,
+        0.1393,
+        -0.323,
+        0.1502
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        -0.0151,
+        0.1467,
+        -0.3053,
+        0.1668
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        -0.1142,
+        0.1133,
+        -0.3334,
+        0.0452
+      ],
+      "pearson_gw_MeanShift": [
+        -0.0436,
+        0.0836,
+        -0.1605,
+        0.1184
+      ],
+      "pearson_gw_CellGemma4bit": [
+        -0.0302,
+        0.0785,
+        -0.1514,
+        0.1169
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        -0.0784,
+        0.0422,
+        -0.1225,
+        0.006
+      ],
+      "deg20_r2_MeanShift": [
+        -0.2937,
+        0.391,
+        -0.8738,
+        0.4505
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -0.2732,
+        0.3757,
+        -0.8005,
+        0.4541
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -0.1806,
+        0.3627,
+        -0.8508,
+        0.3947
+      ],
+      "rmse_MeanShift": [
+        0.6489,
+        0.1252,
+        0.4877,
+        0.8954
+      ],
+      "rmse_CellGemma4bit": [
+        0.6428,
+        0.1264,
+        0.4768,
+        0.891
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.6595,
+        0.1292,
+        0.5224,
+        0.9177
+      ],
+      "sign_err_CellGemma4bit": [
+        0.45,
+        0.0404,
+        0.4,
+        0.53
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.53,
+        0.0351,
+        0.49,
+        0.6
+      ],
+      "w1_ControlCell": [
+        12.4277,
+        4.4138,
+        7.9629,
+        21.255
+      ],
+      "w1_MeanShift": [
+        13.0032,
+        4.2683,
+        8.523,
+        21.5363
+      ],
+      "w1_CellGemma4bit": [
+        12.8056,
+        4.0654,
+        8.5561,
+        20.9335
+      ],
+      "w1_CellGemma_EquiCalib": [
+        12.7494,
+        4.4468,
+        7.987,
+        21.6354
+      ]
+    },
+    "Paired_Longitudinal_Class_I_SKCM": {
+      "n_conditions": 18,
+      "n_patients": 11,
+      "pearson_deg100_MeanShift": [
+        0.0035,
+        0.0657,
+        -0.1103,
+        0.1376
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.054,
+        0.0717,
+        -0.0797,
+        0.1911
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.3196,
+        0.0924,
+        0.1366,
+        0.4822
+      ],
+      "pearson_gw_MeanShift": [
+        -0.0046,
+        0.0173,
+        -0.0359,
+        0.0263
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.0088,
+        0.0168,
+        -0.024,
+        0.0388
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.1134,
+        0.0447,
+        0.0363,
+        0.1996
+      ],
+      "deg20_r2_MeanShift": [
+        -4.118,
+        1.5015,
+        -7.1261,
+        -1.9309
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -3.9439,
+        1.4753,
+        -6.9468,
+        -1.8224
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -3.9729,
+        1.7107,
+        -7.4815,
+        -1.6305
+      ],
+      "rmse_MeanShift": [
+        0.7101,
+        0.0637,
+        0.5831,
+        0.8276
+      ],
+      "rmse_CellGemma4bit": [
+        0.7037,
+        0.0633,
+        0.5784,
+        0.8178
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.6843,
+        0.0661,
+        0.5559,
+        0.8082
+      ],
+      "sign_err_CellGemma4bit": [
+        0.4741,
+        0.0417,
+        0.3982,
+        0.5477
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.3977,
+        0.0629,
+        0.2909,
+        0.5205
+      ],
+      "w1_ControlCell": [
+        15.1115,
+        1.4198,
+        12.1094,
+        17.4176
+      ],
+      "w1_MeanShift": [
+        15.3402,
+        1.4097,
+        12.4191,
+        17.6292
+      ],
+      "w1_CellGemma4bit": [
+        15.1297,
+        1.3926,
+        12.2216,
+        17.4094
+      ],
+      "w1_CellGemma_EquiCalib": [
+        14.8965,
+        1.38,
+        12.0347,
+        17.1942
+      ]
+    },
+    "Unpaired_CrossPatient_Class_II_SKCM": {
+      "n_conditions": 12,
+      "n_patients": 8,
+      "pearson_deg100_MeanShift": [
+        -0.094,
+        0.1017,
+        -0.2754,
+        0.0918
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        -0.074,
+        0.0963,
+        -0.2407,
+        0.1004
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        -0.3044,
+        0.1327,
+        -0.5132,
+        -0.0454
+      ],
+      "pearson_gw_MeanShift": [
+        -0.044,
+        0.0257,
+        -0.0926,
+        -0.0023
+      ],
+      "pearson_gw_CellGemma4bit": [
+        -0.0378,
+        0.0237,
+        -0.0827,
+        -0.0001
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        -0.1038,
+        0.0516,
+        -0.1849,
+        -0.0059
+      ],
+      "deg20_r2_MeanShift": [
+        -1.9325,
+        0.4801,
+        -2.8974,
+        -1.2004
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -1.9203,
+        0.4802,
+        -2.8787,
+        -1.1945
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -1.9976,
+        0.4369,
+        -2.8619,
+        -1.3359
+      ],
+      "rmse_MeanShift": [
+        0.7252,
+        0.0626,
+        0.6137,
+        0.8419
+      ],
+      "rmse_CellGemma4bit": [
+        0.7228,
+        0.0626,
+        0.6116,
+        0.8394
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        0.7459,
+        0.0638,
+        0.6335,
+        0.8683
+      ],
+      "sign_err_CellGemma4bit": [
+        0.5669,
+        0.0472,
+        0.4781,
+        0.6475
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.6344,
+        0.0614,
+        0.5125,
+        0.7281
+      ],
+      "w1_ControlCell": [
+        14.1148,
+        1.4455,
+        11.6396,
+        16.9433
+      ],
+      "w1_MeanShift": [
+        14.4327,
+        1.4794,
+        11.9333,
+        17.2774
+      ],
+      "w1_CellGemma4bit": [
+        14.4261,
+        1.4929,
+        11.9112,
+        17.294
+      ],
+      "w1_CellGemma_EquiCalib": [
+        14.6675,
+        1.484,
+        12.1709,
+        17.574
+      ]
+    },
+    "Unpaired_RaceAgeConfounded_Class_II_OV": {
+      "n_conditions": 4,
+      "n_patients": 4,
+      "pearson_deg100_MeanShift": [
+        0.0614,
+        0.0815,
+        -0.0796,
+        0.2024
+      ],
+      "pearson_deg100_CellGemma4bit": [
+        0.2055,
+        0.1638,
+        -0.0769,
+        0.4878
+      ],
+      "pearson_deg100_CellGemma_EquiCalib": [
+        0.2406,
+        0.0801,
+        0.1226,
+        0.4102
+      ],
+      "pearson_gw_MeanShift": [
+        0.0666,
+        0.081,
+        -0.0726,
+        0.2057
+      ],
+      "pearson_gw_CellGemma4bit": [
+        0.0931,
+        0.0955,
+        -0.0713,
+        0.2576
+      ],
+      "pearson_gw_CellGemma_EquiCalib": [
+        0.0381,
+        0.027,
+        0.0046,
+        0.0933
+      ],
+      "deg20_r2_MeanShift": [
+        -3.6982,
+        1.1516,
+        -5.9397,
+        -1.9764
+      ],
+      "deg20_r2_CellGemma4bit": [
+        -3.6098,
+        1.0883,
+        -5.731,
+        -1.9575
+      ],
+      "deg20_r2_CellGemma_EquiCalib": [
+        -3.2773,
+        1.1358,
+        -5.4306,
+        -1.4672
+      ],
+      "rmse_MeanShift": [
+        1.6076,
+        0.1913,
+        1.2556,
+        1.8755
+      ],
+      "rmse_CellGemma4bit": [
+        1.5914,
+        0.1844,
+        1.2462,
+        1.8553
+      ],
+      "rmse_CellGemma_EquiCalib": [
+        1.5575,
+        0.1898,
+        1.2063,
+        1.8159
+      ],
+      "sign_err_CellGemma4bit": [
+        0.485,
+        0.0479,
+        0.395,
+        0.55
+      ],
+      "sign_err_CellGemma_EquiCalib": [
+        0.3675,
+        0.0125,
+        0.345,
+        0.39
+      ],
+      "w1_ControlCell": [
+        25.7524,
+        7.0778,
+        14.5012,
+        37.0037
+      ],
+      "w1_MeanShift": [
+        25.7008,
+        7.0433,
+        14.4906,
+        36.911
+      ],
+      "w1_CellGemma4bit": [
+        25.485,
+        6.9296,
+        14.4906,
+        36.4794
+      ],
+      "w1_CellGemma_EquiCalib": [
+        25.7453,
+        6.046,
+        16.2646,
+        35.3833
+      ]
+    }
+  },
+  "randolph_n89_4bit_tests": {
+    "cg_eur_rmse": 1.4784,
+    "cg_afr_rmse": 1.6133,
+    "mwu_p_cg_rmse_afr_vs_eur": 0.09015901056331717,
+    "mwu_p_cg_p100_afr_vs_eur": 0.10864960840117552,
+    "mwu_p_cg_pgw_afr_vs_eur": 0.22612557181084425,
+    "eq_noeq_afr_rmse": 0.3415,
+    "eq_gtex_afr_rmse": 0.3414,
+    "wilcoxon_p_equi_vs_cg_afr": 1.7053025658242404e-13,
+    "wilcoxon_p_equi_vs_noeq_afr": 0.06051484203152313
+  },
+  "cg4bit_gene_eqtl_audit": {
+    "genes": [
+      "OAS1",
+      "OAS3",
+      "IFI44L",
+      "MX1",
+      "ISG15",
+      "IFITM1",
+      "IFI6",
+      "RSAD2",
+      "IFIT3",
+      "IFI44",
+      "LY6E",
+      "CXCL10",
+      "APOL1",
+      "BST2",
+      "TLR7",
+      "IL6",
+      "TNF",
+      "IL1B",
+      "CCL2",
+      "SOCS3",
+      "STAT1",
+      "STAT3",
+      "IRF1",
+      "IRF7",
+      "JAK1",
+      "NFKBIA",
+      "GNLY",
+      "HLA-C",
+      "B2M",
+      "GAPDH"
+    ],
+    "mse_EUR": [
+      6.02875,
+      3.053,
+      4.67922,
+      6.81627,
+      0.23543,
+      5.27118,
+      7.32553,
+      6.32476,
+      7.11942,
+      5.90341,
+      0.96882,
+      11.67813,
+      1.41374,
+      0.60103,
+      0.05061,
+      0.08548,
+      0.00438,
+      0.44196,
+      1.71921,
+      0.03702,
+      0.78143,
+      0.17312,
+      0.91632,
+      1.43037,
+      0.08827,
+      0.08495,
+      0.079,
+      0.22853,
+      0.0709,
+      0.08453
+    ],
+    "mse_AFR": [
+      6.9006,
+      3.23032,
+      5.10154,
+      7.4381,
+      0.3614,
+      6.15531,
+      7.97403,
+      7.097,
+      8.87307,
+      6.91445,
+      1.21707,
+      13.52657,
+      1.44228,
+      0.85324,
+      0.0288,
+      0.07861,
+      0.00142,
+      0.59149,
+      1.77827,
+      0.03565,
+      0.77733,
+      0.29013,
+      1.04574,
+      1.45734,
+      0.05464,
+      0.30341,
+      0.4285,
+      0.59917,
+      0.92377,
+      0.51465
+    ],
+    "mse_AFR_EquiCalib": [
+      0.11583,
+      0.1747,
+      0.24182,
+      0.49834,
+      0.12085,
+      0.04055,
+      0.1119,
+      0.44892,
+      0.20918,
+      0.53907,
+      0.38237,
+      1.47794,
+      0.15452,
+      0.12496,
+      0.02358,
+      0.02935,
+      0.00069,
+      0.38183,
+      0.11795,
+      0.02348,
+      0.27936,
+      0.17179,
+      0.2121,
+      0.37717,
+      0.04213,
+      0.33622,
+      0.47704,
+      0.54322,
+      1.03759,
+      0.44086
+    ],
+    "n_tested_fst": 24,
+    "n_untested_nan": 6,
+    "spearman_fst_vs_afr_mse": -0.0617,
+    "p_fst_vs_afr_mse": 0.7744295754905792,
+    "spearman_fst_vs_afr_eur_ratio": 0.2835,
+    "p_fst_vs_afr_eur_ratio": 0.1794834429755076,
+    "spearman_loeuf_vs_afr_mse": 0.6129,
+    "p_loeuf_vs_afr_mse": 0.000317354235112395,
+    "spearman_loeuf_vs_eur_mse": 0.5867,
+    "p_loeuf_vs_eur_mse": 0.0006560234567413749,
+    "spearman_loeuf_vs_afr_eur_ratio": 0.0394,
+    "p_loeuf_vs_afr_eur_ratio": 0.8363280448538088
+  }
+}
