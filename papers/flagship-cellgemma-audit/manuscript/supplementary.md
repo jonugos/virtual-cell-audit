@@ -10,7 +10,7 @@
 
 ## Supplementary Table S1 | Complete Registry of Canonical Flagship Claims (flagship_master_claims.csv)
 
-Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*, `https://github.com/jonugos/virtual-cell-audit`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`; companion inference preprint `FlashCellGemma` at `https://github.com/jonugos/flash-cellgemma`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902490`; v1.0.0 `https://doi.org/10.5281/zenodo.24902491`; related CRISPR screen-ontology benchmark at `https://github.com/jonugos/crispr-screen-hygiene-case-study`) traces verbatim to a machine-readable output generated inside Tracks 01 (P1), 03 (P3), 04 (P4), and 05 (P5):
+Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*; `https://github.com/jonugos/virtual-cell-audit`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`) traces verbatim to a machine-readable output generated inside Tracks 01 (P1), 03 (P3), 04 (P4), and 05 (P5):
 
 | Source Track | Metric Key | Verified Value | Unit | Underlying Result File |
 | :--- | :--- | ---: | :--- | :--- |
