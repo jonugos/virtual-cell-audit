@@ -7,8 +7,6 @@
 <div class="meta-line">Reporting Standards: STROBE-Equity · TRIPOD+AI</div>
 </div>
 
-> **Research Use Only Disclaimer:** All computational analyses, target–drug occupancy reconstructions, cis-regulatory predictions, AlphaGenome sequence variant scans, and transcriptomic target-safety profiles reported herein are intended strictly for pre-clinical research and computational benchmarking (Research Use Only) and do not constitute clinical, diagnostic, or therapeutic recommendations.
-
 ---
 
 ## Abstract

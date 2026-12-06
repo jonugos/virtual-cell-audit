@@ -58,7 +58,7 @@ Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the
 
 ## Supplementary Note 1 | Provenance of Retired Standalone Immunotherapy Sub-Project (Track 03)
 
-Standalone Track 03 (`papers/03-therapeutic-window-immunotherapy/STATUS_SUPERSEDED.md`) was retired as an independent clinical combination paper because pure *in silico* drug-combination nominations lack prospective wet-lab flow-cytometry and CAR-T cytolysis validation. All verified primary data extracted during Track 03 (specifically UPenn GSE346114 replicate-level thyroid carcinoma RNA-seq for TPC-1, B-CPAP, IHH-4, and FTC-133 at *n* = 3 replicates per line, and Human Protein Atlas v24 healthy single-cell consensus nCPM profiles across alveolar lung, cardiomyocytes, hepatocytes, renal tubular/podocyte epithelium, CNS, and mucosal/barrier myeloid cells) are summarized in **Supplementary Table S2** and integrated as Section 2.4 (Figure 6) of the main manuscript under Research Use Only scoping.
+Standalone Track 03 (`papers/03-therapeutic-window-immunotherapy/STATUS_SUPERSEDED.md`) was retired as an independent clinical combination paper because pure *in silico* drug-combination nominations lack prospective wet-lab flow-cytometry and CAR-T cytolysis validation. All verified primary data extracted during Track 03 (specifically UPenn GSE346114 replicate-level thyroid carcinoma RNA-seq for TPC-1, B-CPAP, IHH-4, and FTC-133 at *n* = 3 replicates per line, and Human Protein Atlas v24 healthy single-cell consensus nCPM profiles across alveolar lung, cardiomyocytes, hepatocytes, renal tubular/podocyte epithelium, CNS, and mucosal/barrier myeloid cells) are summarized in **Supplementary Table S2** and integrated as Section 2.4 (Figure 6) of the main manuscript.
 
 ---
 
