@@ -8,9 +8,9 @@
 
 ---
 
-## Supplementary Table S1 | Complete Registry of Canonical Claims (`flagship_master_claims.csv`)
+## Supplementary Table S1 | Complete Registry of Canonical Flagship Claims (flagship_master_claims.csv)
 
-This registry links each headline metric in **Sections 2.1–2.4** and **Figures 1–6** of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*; `https://github.com/jonugos/virtual-cell-audit`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`) to its exact result file. Track codes indicate the analytical module (`P1`, formulation and quality-control audit; `P3`, CAR-T resistance and vital-organ safety; `P4`, knowledge-graph, polypharmacology, and chromatin audit; `P5`, ancestry and clinical cohort calibration). Key units: `NormRec` scales prediction accuracy between the control baseline (`0`) and biological replicate parity (`1`); `FP-DEGs` counts false-positive differentially expressed genes called on true zero-DEG inert perturbations; `W1` is Top-20 DEG 1-Wasserstein distribution error (lower is better); `TPM` and `nCPM` report transcripts and normalized consensus counts per million.
+Every headline quantitative claim in Sections 2.1–2.4 and Figures 1–6 of the main manuscript (*Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models*; `https://github.com/jonugos/virtual-cell-audit`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`) traces verbatim to a machine-readable output generated inside Tracks 01 (P1), 03 (P3), 04 (P4), and 05 (P5):
 
 | Source Track | Metric Key | Verified Value | Unit | Underlying Result File |
 | :--- | :--- | ---: | :--- | :--- |
@@ -56,13 +56,13 @@ This registry links each headline metric in **Sections 2.1–2.4** and **Figures
 
 ---
 
-## Supplementary Note 1 | Provenance of the Thyroid CAR-T and Healthy-Tissue Analyses
+## Supplementary Note 1 | Provenance of Retired Standalone Immunotherapy Sub-Project (Track 03)
 
-We evaluated CellGemma's thyroid carcinoma CAR-T candidates (`Table A.21` of ref. [5]) strictly through primary public transcriptomic data rather than proposing *in silico* drug combinations for clinical use, because prospective wet-lab flow cytometry and cytolysis validation would be required to test combination therapies directly. All primary data supporting **Section 2.4** and **Figure 6** (specifically replicate-level UPenn `GSE346114` thyroid carcinoma RNA-seq for TPC-1, B-CPAP, IHH-4, and FTC-133 at *n* = 3 replicates per line, plus Human Protein Atlas v24 healthy single-cell consensus profiles across alveolar lung, cardiomyocytes, hepatocytes, renal tubular/podocyte cells, central nervous system, and mucosal/barrier myeloid cells) are reported in **Supplementary Table S2**.
+Standalone Track 03 (`papers/03-therapeutic-window-immunotherapy/STATUS_SUPERSEDED.md`) was retired as an independent clinical combination paper because pure *in silico* drug-combination nominations lack prospective wet-lab flow-cytometry and CAR-T cytolysis validation. All verified primary data extracted during Track 03 (specifically UPenn GSE346114 replicate-level thyroid carcinoma RNA-seq for TPC-1, B-CPAP, IHH-4, and FTC-133 at *n* = 3 replicates per line, and Human Protein Atlas v24 healthy single-cell consensus nCPM profiles across alveolar lung, cardiomyocytes, hepatocytes, renal tubular/podocyte epithelium, CNS, and mucosal/barrier myeloid cells) are summarized in **Supplementary Table S2** and integrated as Section 2.4 (Figure 6) of the main manuscript.
 
 ---
 
-## Supplementary Table S2 | UPenn GSE346114 Escape Axis and HPA v24 Healthy-Organ Comparison
+## Supplementary Table S2 | UPenn GSE346114 Escape Axis & HPA v24 Vital-Organ Comparison
 
 | Cell Line (Thyroid) | CAR-T Rem. Area (Ref. 5) | *GPNMB* (TPM) | *TIMP3* (TPM) | *ADAM10* (TPM) | *TIMP3*/*ADAM10* | *BCL2L1* (TPM) | *PVR* (TPM) |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -71,4 +71,4 @@ We evaluated CellGemma's thyroid carcinoma CAR-T candidates (`Table A.21` of ref
 | **IHH-4** | 62.0% (Intermediate) | 0.51 ± 0.33 | 0.00 ± 0.00 | 22.91 ± 5.30 | 0.0000 | 33.70 ± 2.24 | 40.00 ± 4.72 |
 | **FTC-133** | Not tested in Table A.21 | 373.64 ± 3.53 | 180.73 ± 8.50 | 101.50 ± 20.05 | 1.7806 | 60.81 ± 1.65 | 89.80 ± 5.97 |
 
-Across HPA v24 healthy single-cell consensus (`rna_single_cell_type.tsv.zip`), *GPNMB* averages 411.5 nCPM in mucosal/barrier myeloid cells, 62.6 nCPM in cardiomyocytes, 28.8 nCPM in podocytes, 4.1 nCPM in hepatocytes, 3.5 nCPM in alveolar lung, 2.5 nCPM in renal epithelium, and 1.0 nCPM in the central nervous system (vital-organ hazard index = 2.072), with no protein immunohistochemistry assays recorded (`ihc_assayed = False`). Detailed tables and analysis scripts for each audit pillar reside alongside this manuscript in the public repository (`https://github.com/jonugos/virtual-cell-audit`).
+Across HPA v24 healthy single-cell consensus (`rna_single_cell_type.tsv.zip`), *GPNMB* registers 411.5 nCPM in mucosal/barrier myeloid cells, 62.6 nCPM in cardiomyocytes, 28.8 nCPM in podocytes, 4.1 nCPM in hepatocytes, 3.5 nCPM in alveolar lung, 2.5 nCPM in renal cells, and 1.0 nCPM in CNS (vital-organ hazard index = 2.072), while lacking protein-level IHC validation (`ihc_assayed = False`). Extended tables and statistical scripts for each pillar (corresponding to Sections 2.1, 2.2, and 2.3 of the main manuscript) reside in `../01-residual-vs-capacity/`, `../04-polypharmacology-chromatin-priors/`, and `../05-donor-ancestry-clinical-generalization/`.
