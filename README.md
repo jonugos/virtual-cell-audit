@@ -1,8 +1,8 @@
 # Virtual-Cell Forensic Audit (`CellGemma`)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24902487.svg)](https://doi.org/10.5281/zenodo.24902487)
+[![bioRxiv](https://img.shields.io/badge/bioRxiv-2026.12.06.771718-B31B1B.svg)](https://doi.org/10.64898/2026.12.06.771718) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24902487.svg)](https://doi.org/10.5281/zenodo.24902487)
 
-Reproducible research codebase, canonical verification tables, publication figures, and preprint manuscript for *Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models* (auditing `google/cellgemma-e4b` across statistical formulation, knowledge-graph and cis-regulatory priors, demographic/clinical cohort confounding, `EquiCalib`, and translational target-safety gating; Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`, `v1.0.0` DOI `https://doi.org/10.5281/zenodo.24902488`).
+Reproducible research codebase, canonical verification tables, publication figures, and preprint manuscript for *Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models* (auditing `google/cellgemma-e4b` across statistical formulation, knowledge-graph and cis-regulatory priors, demographic/clinical cohort confounding, `EquiCalib`, and translational target-safety gating; bioRxiv DOI `https://doi.org/10.64898/2026.12.06.771718`, Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`, `v1.0.0` DOI `https://doi.org/10.5281/zenodo.24902488`).
 
 > **Author:** João Rocha-Gomes, MD, MSc (RISE-Health, Faculty of Medicine, University of Porto · ORCID `https://orcid.org/0000-0002-8306-4952`).
 

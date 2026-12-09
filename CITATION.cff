@@ -18,9 +18,30 @@ keywords:
   - algorithmic fairness
   - polypharmacology
   - chromatin accessibility
+preferred-citation:
+  type: article
+  title: "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models"
+  authors:
+    - family-names: Rocha-Gomes
+      given-names: João
+      orcid: "https://orcid.org/0000-0002-8306-4952"
+  journal: "bioRxiv"
+  doi: "10.64898/2026.12.06.771718"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1"
+  year: 2026
 references:
   - type: article
     title: "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models"
+    authors:
+      - family-names: Rocha-Gomes
+        given-names: João
+        orcid: "https://orcid.org/0000-0002-8306-4952"
+    journal: "bioRxiv"
+    doi: "10.64898/2026.12.06.771718"
+    url: "https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1"
+    year: 2026
+  - type: dataset
+    title: "Virtual-Cell Forensic Audit (Code, Verification Tables, and Figures)"
     authors:
       - family-names: Rocha-Gomes
         given-names: João
