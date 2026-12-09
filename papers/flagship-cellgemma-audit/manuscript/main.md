@@ -169,10 +169,12 @@ All two-group paired or independent comparisons used two-sided Wilcoxon signed-r
 
 ## Declarations & Data Availability
 
-- **Code & Data Availability:** All analysis scripts, configuration files, verified summary tables, and figure generators are publicly available under the MIT License at `https://github.com/jonugos/virtual-cell-audit` (preprint DOI `https://doi.org/10.64898/2026.12.06.771718`; Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`). All underlying experimental datasets analyzed in this audit are publicly accessible from their primary repositories (CellGemma weights and checkpoints at Hugging Face `google/cellgemma-e4b`; NCBI GEO `GSE162632`, `GSE96583`, `GSE346114`, and TISCH2 series; STRING v12; ChEMBL v37; ENCODE SCREEN v4; UniBind; GTEx V10; gnomAD v4; and Human Protein Atlas v24).
+- **Data Availability:** All experimental datasets and pretrained checkpoints analyzed in this study are publicly available from their primary repositories: CellGemma weights and Stage-2 decoder checkpoints at Hugging Face (`google/cellgemma-e4b`); NCBI Gene Expression Omnibus accessions `GSE162632`, `GSE96583`, `GSE346114`, and the 20 TISCH2 series; STRING v12; ChEMBL v37; ENCODE SCREEN v4; UniBind; GTEx V10; gnomAD v4; and Human Protein Atlas v24. Processed verification tables and summary artifacts are archived on Zenodo (Concept DOI `https://doi.org/10.5281/zenodo.24902487`; v1.0.0 `https://doi.org/10.5281/zenodo.24902488`).
+- **Code Availability:** All analysis scripts, verification gates (`Rhaister+`, `PolyChrom-Gate`, `ClinPerturb-Clean`, `EquiCalib`), configuration files, and figure generators are openly available under the MIT License at `https://github.com/jonugos/virtual-cell-audit` (preprint DOI `https://doi.org/10.64898/2026.12.06.771718`; permanent Zenodo archive `https://doi.org/10.5281/zenodo.24902487`).
 - **Funding:** The author received no specific funding for this work.
+- **Author Contributions:** J.R.G. conceived and designed the study, developed the methodology and open-source software, performed all statistical and computational analyses, generated the figures, and wrote and revised the manuscript.
 - **Competing Interests:** J.R.G. reports a current role with Tandem Health and a former role with Ada Health, both outside the submitted work; neither organization had any role in the study design, data collection and analysis, decision to publish, or preparation of the manuscript.
-- **Ethics Statement:** Not applicable; all analyses rely exclusively on publicly available, de-identified datasets and model weights.
+- **Ethics Statement:** Not applicable; all analyses rely exclusively on publicly available, de-identified datasets and open model weights.
 
 ---
 

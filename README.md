@@ -19,20 +19,31 @@ Reproducible research codebase, canonical verification tables, publication figur
 - [`papers/03-therapeutic-window-immunotherapy/`](papers/03-therapeutic-window-immunotherapy/STATUS_SUPERSEDED.md): Archived module preserving verified `UPenn GSE346114` and `HPA v24` JSONs integrated into Section 2.4 of the flagship manuscript.
 - [`shared/src/cellgemma_shared/`](shared/src/cellgemma_shared/__init__.py): Shared PyTorch/HuggingFace loader, `ExpressionDecoder`, and prompt helpers.
 
-## Environment Setup & Reproduction
+## System Requirements, Installation & Reproduction
 
+### System & Hardware Requirements
+- **Operating System:** Tested on Windows 11 (64-bit) and Linux (`x86_64`) with Python `>= 3.11` (verified on Python `3.13`).
+- **Software Dependencies:** Core dependencies pinned in [`pyproject.toml`](pyproject.toml) (`numpy>=1.26`, `scipy>=1.13`, `pandas>=2.2`, `scikit-learn>=1.5`, `anndata>=0.10`, `scanpy>=1.10`, `statsmodels>=0.14`, `matplotlib>=3.9`, `seaborn>=0.13`, `safetensors>=0.4`, `huggingface-hub>=0.25`, `typst>=0.15`; optional `[llm]` stack `torch>=2.5`, `transformers>=4.49`, `accelerate>=1.0`, `bitsandbytes>=0.45`, `peft>=0.13`).
+- **Hardware:** Any standard CPU desktop (`>= 8 GB` RAM) reproduces all canonical audit tables, statistical checks, publication figures, and submission PDFs from archived outputs; live 4-bit NF4 `google/cellgemma-e4b` GPU evaluations require an `8 GB` VRAM CUDA GPU with `>= 32 GB` host RAM.
+
+### Installation (Typical time: ~2–3 minutes)
 ```bash
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .\.venv\Scripts\activate
-pip install -e ".[core]"
+pip install -e ".[core,pdf]"
+# Optional, for live 4-bit GPU model evaluation:
+# pip install -e ".[core,pdf,llm]"
 ```
 
+### Quick Demo (Expected runtime: < 30 seconds on CPU)
 ```powershell
 .\.venv\Scripts\python.exe papers\flagship-cellgemma-audit\src\build_flagship_audit.py
 .\.venv\Scripts\python.exe scripts\build_submission_pdfs.py
 ```
+- **Expected Output:** Deterministically verifies all `39/39` canonical quantitative claims in [`papers/flagship-cellgemma-audit/results/flagship_master_claims.csv`](papers/flagship-cellgemma-audit/results/flagship_master_claims.csv), renders `Fig1`–`Fig6`, and compiles [`submissions/Manuscript_A_Flagship_CellGemma_Audit.pdf`](submissions/Manuscript_A_Flagship_CellGemma_Audit.pdf) alongside [`submissions/Supplementary_A_Flagship_CellGemma_Audit.pdf`](submissions/Supplementary_A_Flagship_CellGemma_Audit.pdf).
 
-Large raw perturbation datasets and model checkpoints are downloaded dynamically or loaded from Hugging Face (`google/cellgemma-e4b`); scripts accepting external genomics/chemistry CLI wrappers or API keys (such as `ALPHAGENOME_API_KEY`) read standard environment variables with zero embedded credentials.
+### Full Reproduction Instructions
+Each pillar inside `papers/` provides standalone end-to-end scripts that load datasets from Hugging Face (`google/cellgemma-e4b`) and primary repositories. Scripts accepting external genomics or chemistry wrappers (such as `ALPHAGENOME_API_KEY`) read standard environment variables with zero embedded credentials.
 
 ## License
 
