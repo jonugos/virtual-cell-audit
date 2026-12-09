@@ -192,7 +192,7 @@ All two-group paired or independent comparisons used two-sided Wilcoxon signed-r
 12. Kedzierska, K. Z., Crawford, L., Amini, A. P. & Lu, A. X. Zero-shot evaluation reveals limitations of single-cell foundation models. *Genome Biology* **26**, 101 (2025). https://doi.org/10.1186/s13059-025-03574-x
 13. Collins, G. S. et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models. *BMJ* **385**, e078378 (2024). https://doi.org/10.1136/bmj-2023-078378
 14. Dewidar, O. et al. Improving the reporting on health equity in observational research (STROBE-Equity): extension checklist and elaboration. *BMJ* **390**, e083882 (2025). https://doi.org/10.1136/bmj-2024-083882
-15. Rocha-Gomes, J. FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models. *Zenodo* (2026). https://doi.org/10.5281/zenodo.24902490
+15. Rocha-Gomes, J. FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models. *bioRxiv* (2026). https://doi.org/10.64898/2026.12.06.771728
 16. Dong, M. et al. Causal identification of single-cell experimental perturbation effects with CINEMA-OT. *Nature Methods* **20**, 1769–1779 (2023). https://doi.org/10.1038/s41592-023-02040-5
 17. Kang, H. M. et al. Multiplexed droplet single-cell RNA-sequencing using natural genetic variation. *Nature Biotechnology* **36**, 89–94 (2018). https://doi.org/10.1038/nbt.4042
 18. Norman, T. M. et al. Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. *Science* **365**, 786–793 (2019). https://doi.org/10.1126/science.aax4438
