@@ -113,7 +113,7 @@ GENCODE v46 annotations were parsed to extract MANE_Select TSS coordinates, codi
 
 ## References
 
-1. **Wang, E., Mahmoudieh, P., et al.** Predicting Transcriptional Responses to Diverse Perturbations with CellGemma. Preprint (2026). Sections 3–4 (pp. 11–16), M.1.1 (pp. 20–21), M.4.1 (p. 39), Table A.21 (p. 85), Fig. A.18 (p. 92).
+1. **Wang, E., Mahmoudieh, P., et al.** Predicting Transcriptional Responses to Diverse Perturbations with CellGemma. *bioRxiv* (2026). https://doi.org/10.64898/2026.12.02.770332
 2. **Avsec, Ž., et al.** Advancing regulatory variant effect prediction with AlphaGenome. *Nature* **649**(8099), 1206–1218 (2026). https://doi.org/10.1038/s41586-025-10014-0
 3. **Baker, D. J., Frommer, L. M., Uslu, U., et al.** AI-driven discovery of GPNMB CAR T cells as a multi-cancer therapy. *Cell* **189**(13), 3871–3882.e12 (2026). https://doi.org/10.1016/j.cell.2026.06.002
 4. **Rose, A. A. N., Annis, M. G., Dong, Z., Pepin, F., Hallett, M., Park, M. & Siegel, P. M.** ADAM10 releases a soluble form of the GPNMB/Osteoactivin extracellular domain with angiogenic properties. *PLOS ONE* **5**(8), e12093 (2010). https://doi.org/10.1371/journal.pone.0012093

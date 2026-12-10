@@ -184,7 +184,7 @@ All two-group paired or independent comparisons used two-sided Wilcoxon signed-r
 2. Bunne, C. et al. How to build the virtual cell with artificial intelligence: Priorities and opportunities. *Cell* **187**, 7045–7063 (2024). https://doi.org/10.1016/j.cell.2024.11.015
 3. Rood, J. E., Hupalowska, A. & Regev, A. Toward a foundation model of causal cell and tissue biology with a Perturbation Cell and Tissue Atlas. *Cell* **187**, 4520–4545 (2024). https://doi.org/10.1016/j.cell.2024.07.035
 4. Cui, H. et al. scGPT: toward building a foundation model for single-cell multi-omics using generative AI. *Nature Methods* **21**, 1470–1480 (2024). https://doi.org/10.1038/s41592-024-02201-0
-5. Wang, E. et al. Predicting transcriptional responses to diverse perturbations with CellGemma. *Google DeepMind Technical Report* (2026). https://huggingface.co/google/cellgemma-e4b
+5. Wang, E. et al. Predicting transcriptional responses to diverse perturbations with CellGemma. *bioRxiv* (2026). https://doi.org/10.64898/2026.12.02.770332
 6. Roohani, Y., Huang, K. & Leskovec, J. Predicting transcriptional outcomes of novel multigene perturbations with GEARS. *Nature Biotechnology* **42**, 927–935 (2024). https://doi.org/10.1038/s41587-023-01905-6
 7. Wenkel, F. et al. TxPert: using multiple knowledge graphs for prediction of transcriptomic perturbation effects. *Nature Biotechnology* (2026). https://doi.org/10.1038/s41587-026-03113-4
 8. Ahlmann-Eltze, C., Huber, W. & Anders, S. Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. *Nature Methods* **22**, 1657–1661 (2025). https://doi.org/10.1038/s41592-025-02772-6

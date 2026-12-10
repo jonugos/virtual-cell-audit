@@ -249,7 +249,7 @@ All reproducible Python audit, preprocessing, `GTEx`/`gnomAD` population-genetic
 2. Bunne, C. *et al.* How to build the virtual cell with artificial intelligence: Priorities and opportunities. *Cell* **187**, 7045–7063 (2024). https://doi.org/10.1016/j.cell.2024.11.015
 3. Ahlmann-Eltze, C., Huber, W. & Anders, S. Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. *Nature Methods* **22**, 1657–1661 (2025). https://doi.org/10.1038/s41592-025-02772-6
 4. Dong, M. *et al.* Causal identification of single-cell experimental perturbation effects with CINEMA-OT. *Nature Methods* **20**, 1769–1779 (2023). https://doi.org/10.1038/s41592-023-02040-5
-5. Wang, E., Mahmoudieh, P. *et al.* (Google DeepMind, University of Pennsylvania, Google Research & University of Michigan). Predicting Transcriptional Responses to Diverse Perturbations with CellGemma. *Technical Report* (92 pp., 2026); weights at `google/cellgemma-e4b`.
+5. Wang, E., Mahmoudieh, P. *et al.* Predicting Transcriptional Responses to Diverse Perturbations with CellGemma. *bioRxiv* (2026). https://doi.org/10.64898/2026.12.02.770332
 6. Han, Y. *et al.* TISCH2: expanded datasets and new tools for single-cell transcriptome analyses of the tumor microenvironment. *Nucleic Acids Research* **51**, D1425–D1431 (2023). https://doi.org/10.1093/nar/gkac959
 7. Nédélec, Y. *et al.* Genetic Ancestry and Natural Selection Drive Population Differences in Immune Responses to Pathogens. *Cell* **167**, 657–669.e21 (2016). https://doi.org/10.1016/j.cell.2016.09.025
 8. Quach, H. *et al.* Genetic Adaptation and Neandertal Admixture Shaped the Immune System of Human Populations. *Cell* **167**, 643–656.e17 (2016). https://doi.org/10.1016/j.cell.2016.09.024
